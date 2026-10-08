@@ -1,0 +1,11 @@
+{
+  "acq_time": {
+    "Description": "EDF start date/time; the day of month is set to 01 for de-identification (year, month and time of day kept)"
+  },
+  "source_file": {
+    "Description": "file name in the deposit zip 'IED during and outside tDCS.zip'"
+  },
+  "condition": {
+    "Description": "per the record: IED1-4 outside tDCS, IED* during tDCS"
+  }
+}

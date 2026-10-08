@@ -1,0 +1,9 @@
+{
+  "SpatialReference": "none: no electrode coordinates are included in the source release (x, y, z = n/a)",
+  "target_stated": {
+    "Description": "Target region of the electrode (shaft) as stated in the Mendeley record description; not a per-contact label"
+  },
+  "group": {
+    "Description": "electrode (shaft) name"
+  }
+}

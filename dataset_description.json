@@ -1,0 +1,43 @@
+{
+  "Name": "Intracerebral epileptic discharges without and during concurrent tDCS in an epileptic patient (bipolar SEEG segments, derivative)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Laurent Koessler",
+    "Samuel Louviot",
+    "Sophie Colnat-Coulbois",
+    "Louise Tyvaert",
+    "Louis Maillard"
+  ],
+  "HowToAcknowledge": "Cite the data: Koessler, L. et al. (2023), 'Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient', Mendeley Data, V1, doi:10.17632/3krd4hrk86.1.",
+  "Funding": [
+    "DrEAM (City College of New York; Universite de Lorraine)",
+    "PhD grant, Conseil regional du Grand Est"
+  ],
+  "EthicsApprovals": [
+    "n/a (record: informed consent; clinical trial NCT03644732)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/3krd4hrk86.1",
+    "https://clinicaltrials.gov/study/NCT03644732"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17632/3krd4hrk86.1",
+      "URL": "https://data.mendeley.com/datasets/3krd4hrk86/1",
+      "Version": "1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Authors' segment selection and bipolar export (data authors)",
+      "Description": "Per the record: five 60-s segments with epileptic discharges, outside (IED1-4) and during tDCS (IED*), selected and exported in a bipolar montage as EDF (1024 Hz). Raw referential recordings not released."
+    },
+    {
+      "Name": "NEMAR iEEG repackaging (f2_convert_tdcs.py)",
+      "Version": "1.0.0",
+      "Description": "EDF header de-identification only (patient field, recording field and start date day -> 01; duplicate labels suffixed ' #2'); data records byte-identical (SHA-256 checked). Sidecars added."
+    }
+  ]
+}

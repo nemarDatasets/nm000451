@@ -1,0 +1,15 @@
+{
+  "sex": {
+    "Description": "record description ('female')",
+    "Levels": {
+      "F": "female"
+    }
+  },
+  "age": {
+    "Description": "record description ('19 yo')",
+    "Units": "year"
+  },
+  "diagnosis": {
+    "Description": "record description"
+  }
+}

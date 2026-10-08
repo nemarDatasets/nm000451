@@ -1,0 +1,6 @@
+filename	acq_time	source_file	condition
+ieeg/sub-01_task-ied_acq-noTDCS_run-1_ieeg.edf	2018-04-01T19:01:02	IED1-bipol_Segment_1.edf	without tDCS
+ieeg/sub-01_task-ied_acq-noTDCS_run-2_ieeg.edf	2018-04-01T13:40:51	IED2-bipol_Segment_1.edf	without tDCS
+ieeg/sub-01_task-ied_acq-noTDCS_run-3_ieeg.edf	2018-04-01T15:43:51	IED3-bipol_Segment_1.edf	without tDCS
+ieeg/sub-01_task-ied_acq-noTDCS_run-4_ieeg.edf	2018-04-01T09:12:38	IED4-bipol_Segment_1.edf	without tDCS
+ieeg/sub-01_task-ied_acq-tDCS_run-1_ieeg.edf	2018-04-01T10:49:28	IED*-bipol_Segment_1.edf	during tDCS

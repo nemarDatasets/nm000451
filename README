@@ -1,0 +1,41 @@
+# Intracerebral epileptic discharges without and during concurrent tDCS (bipolar SEEG segments, derivative)
+
+**This is a DERIVATIVE dataset.** It repackages the five EDF files of the Mendeley Data record
+doi:10.17632/3krd4hrk86.1 (Koessler, Louviot, Colnat-Coulbois, Tyvaert, Maillard; Universite de Lorraine / CHU de Nancy;
+CC-BY-4.0). These are **five 60-second bipolar SEEG segments selected by the authors** from one patient's intracerebral
+monitoring; **the raw (referential, continuous) recording was not released.** Total signal: 5 x 60 s = 300 s.
+
+## From the record description (quoted facts only)
+- One patient (female, 19 years) with refractory insulo-opercular epilepsy; informed consent; study NCT03644732.
+- Electrodes: A', B', C' and P' targeted the temporal pole and the mesial and neocortical temporal lobe; H', I', L', O', R',
+  S' and T' the insular cortex and the operculum; G', J', K', M', W' and X' the mesial and neocortical frontal lobe.
+- Recorded at 1024 Hz with a 256-channel amplifier (SD LTM 256 Headbox, Micromed, Italy); reference: an iEEG contact in the
+  white matter.
+- tDCS: +1 mA at the anode (T7) and -1 mA at the cathode (C6), 20 min, two HD electrodes (12 mm, Soterix Medical), Z < 5 kOhm.
+- Five spontaneous seizures occurred over four days; ictal discharges were recorded in S'1-2 to 8-9 and O'5-6 to O'9-10;
+  seizure 5 occurred after 8 min of tDCS.
+- "Five datasets of ictal epileptic discharges outside (IED1-4) and during tDCS (IED*) were identified and selected ... with
+  the same 60 seconds duration (bipolar montage)."
+
+## Layout
+- `sub-01/ieeg/sub-01_task-ied_acq-noTDCS_run-1..4_ieeg.edf` = deposit files IED1..IED4 (outside tDCS);
+  `sub-01_task-ied_acq-tDCS_run-1_ieeg.edf` = deposit file IED* (during tDCS). Mapping in `sub-01_scans.tsv`.
+- 207 channels per file, all bipolar derivations between adjacent contacts (type SEEG, µV). The EDFs carry no
+  annotations, so there are no events files; the discharges are not marked in the release.
+- `electrodes.tsv` (space-Other) lists the contact names found in the channel labels with n/a coordinates (none released)
+  and the electrode-level target stated by the record. `sourcedata/figure2_electrode_positions.jpg` is the authors' figure
+  of electrode positions (byte-identical; renamed).
+
+## Changes made here (CC-BY "indicate if changes were made")
+- De-identification of the EDF headers only: patient field -> `X X X X`; recording field -> `Startdate 01-MON-YYYY`; start
+  date day -> 01 (year, month and time of day kept). The original headers held a patient name and full dates, so the
+  original EDFs and the original zip are not redistributed here. The SHA-256 of the data records (all bytes after the
+  header) is identical before and after for every file (values in the conversion report).
+- The source EDFs contain 11 bipolar labels twice (electrode(s) O'); the second occurrence is renamed with the suffix ` #2`
+  (channels.tsv says whether the two traces are identical). No sample value was changed, no filtering, resampling or
+  re-referencing was applied.
+
+## Source and licence
+Koessler, L., Louviot, S., Colnat-Coulbois, S., Tyvaert, L., Maillard, L. (2023). Intracerebral Epileptic Discharges Without
+and During Concurrent tDCS in an Epileptic Patient. Mendeley Data, V1. doi:10.17632/3krd4hrk86.1. Licence CC-BY-4.0 (kept).
+Funding (record): DrEAM (City College of New York, Universite de Lorraine); PhD grant, Conseil regional du Grand Est.
