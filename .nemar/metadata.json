@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Laurent Koessler": {},
+    "Samuel Louviot": {},
+    "Sophie Colnat-Coulbois": {},
+    "Louise Tyvaert": {},
+    "Louis Maillard": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/3krd4hrk86.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000451",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000451",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "DrEAM (City College of New York; Universite de Lorraine)"
+    },
+    {
+      "funder_name": "PhD grant, Conseil regional du Grand Est"
+    },
+    {
+      "funder_name": "Conseil regional du Grand Est",
+      "award_title": "PhD grant"
+    }
+  ],
+  "title": "Intracerebral epileptic discharges without and during concurrent tDCS in an epileptic patient (bipolar SEEG segments, derivative)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "122 MB (7 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".jpg",
+    ".json",
+    ".tsv"
+  ],
+  "description": "Five 60-second bipolar stereo-EEG (SEEG) segments from a single 19-year-old female patient with refractory insulo-opercular epilepsy, containing epileptic discharges recorded outside (four segments) and during (one segment) concurrent transcranial direct current stimulation (tDCS). This is a BIDS derivative repackaging of a Mendeley Data record, with EDF headers de-identified and data values unchanged. The raw referential continuous recording was not released.",
+  "methods_description": "Intracerebral EEG was recorded at 1024 Hz with a 256-channel Micromed amplifier, referenced to a white-matter contact. tDCS was delivered for 20 min at +1 mA (anode T7) and -1 mA (cathode C6) through two 12 mm HD electrodes. The authors selected five 60 s segments with epileptic discharges and exported them in a bipolar montage.",
+  "keywords": [
+    {
+      "term": "SEEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Transcranial Direct Current Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "epileptic discharges"
+    },
+    {
+      "term": "insulo-opercular epilepsy"
+    }
+  ],
+  "source_hash": "4eefc2ab83bc785b0620aa0ab8794b70c7a8daffa71485486a7d4d85c1d53070"
+}
