@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Intracerebral epileptic discharges without and during concurrent tDCS in an epileptic patient: bipolar SEEG segments (Koessler-2023-transcranial-10.1016/j.brs.2023.03.040)",
+  "description": "This derivative dataset repackages five 60-second bipolar stereo-EEG (SEEG) segments from a single patient with refractory insulo-opercular epilepsy. Four segments contain epileptic discharges recorded outside transcranial direct current stimulation (tDCS), and one was recorded during concurrent tDCS (+1 mA anode at T7, -1 mA cathode at C6). The data were recorded at 1024 Hz across 207 bipolar channels and are released as EDF files with de-identified headers.",
+  "methods_description": "SEEG was recorded at 1024 Hz with a 256-channel Micromed amplifier, using a white-matter contact as the reference. tDCS was delivered for 20 min through two 12 mm HD electrodes (Soterix Medical). The authors selected five 60 s segments containing epileptic discharges and exported them in a bipolar montage. Here, only the EDF headers were de-identified, and the data records were left unchanged.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Laurent Koessler": {},
     "Samuel Louviot": {},
@@ -8,6 +13,30 @@
     "Louise Tyvaert": {},
     "Louis Maillard": {}
   },
+  "keywords": [
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Transcranial Direct Current Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "interictal epileptiform discharges"
+    },
+    {
+      "term": "insular cortex"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/3krd4hrk86.1",
@@ -37,48 +66,21 @@
       "award_title": "PhD grant"
     }
   ],
-  "title": "Intracerebral epileptic discharges without and during concurrent tDCS in an epileptic patient (bipolar SEEG segments, derivative)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
-    "122 MB (7 files)"
+    "243 MB (12 files)"
   ],
   "formats": [
     ".edf",
     ".jpg",
     ".json",
-    ".tsv"
+    ".md",
+    ".tsv",
+    ".yml"
   ],
-  "description": "Five 60-second bipolar stereo-EEG (SEEG) segments from a single 19-year-old female patient with refractory insulo-opercular epilepsy, containing epileptic discharges recorded outside (four segments) and during (one segment) concurrent transcranial direct current stimulation (tDCS). This is a BIDS derivative repackaging of a Mendeley Data record, with EDF headers de-identified and data values unchanged. The raw referential continuous recording was not released.",
-  "methods_description": "Intracerebral EEG was recorded at 1024 Hz with a 256-channel Micromed amplifier, referenced to a white-matter contact. tDCS was delivered for 20 min at +1 mA (anode T7) and -1 mA (cathode C6) through two 12 mm HD electrodes. The authors selected five 60 s segments with epileptic discharges and exported them in a bipolar montage.",
-  "keywords": [
-    {
-      "term": "SEEG"
-    },
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "Transcranial Direct Current Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "epileptic discharges"
-    },
-    {
-      "term": "insulo-opercular epilepsy"
-    }
-  ],
-  "source_hash": "4eefc2ab83bc785b0620aa0ab8794b70c7a8daffa71485486a7d4d85c1d53070"
+  "source_hash": "74d2c983a844249e89ff497f845d5a81e940938c8dc147ac28fc2e3db6bf7b1e"
 }
