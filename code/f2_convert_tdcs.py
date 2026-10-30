@@ -100,7 +100,7 @@ for fn, (acq, run) in MAP:
         "Manufacturer": "Micromed", "ManufacturersModelName": "SD LTM 256 Headbox (256-channel amplifier)",
         "iEEGReference": "Bipolar derivations between adjacent contacts of the same electrode, as exported by the authors (e.g. \"S'_1 - S'_2\"). Recording reference (record description): an iEEG contact located in the white matter.",
         "SEEGChannelCount": ns, "ECOGChannelCount": 0, "EEGChannelCount": 0, "EOGChannelCount": 0, "ECGChannelCount": 0, "EMGChannelCount": 0, "MiscChannelCount": 0, "TriggerChannelCount": 0,
-        "RecordingDuration": nrec * 1.0, "RecordingType": "epoched", "EpochLength": nrec * 1.0,
+        "RecordingDuration": nrec * 1.0, "RecordingType": "continuous",  # Oct 2026: was epoched (one uninterrupted segment per file)
         "iEEGPlacementScheme": "Depth electrodes A', B', C', P' (temporal pole, mesial and neocortical temporal lobe); H', I', L', O', R', S', T' (insular cortex and operculum); G', J', K', M', W', X' (mesial and neocortical frontal lobe), as stated in the record description.",
         "ElectricalStimulation": acq == "tDCS",
         "ElectricalStimulationParameters": ("Transcranial direct current stimulation: +1 mA at the anode (T7 scalp position), -1 mA at the cathode (C6 scalp position), 20 min total duration, two HD electrodes (12 mm external diameter, Soterix Medical), impedance < 5 kOhm (record description). Segment selected during tDCS." if acq == "tDCS" else "n/a (segment outside tDCS)")})
