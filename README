@@ -20,6 +20,8 @@ monitoring; **the raw (referential, continuous) recording was not released.** To
 ## Layout
 - `sub-01/ieeg/sub-01_task-ied_acq-noTDCS_run-1..4_ieeg.edf` = deposit files IED1..IED4 (outside tDCS);
   `sub-01_task-ied_acq-tDCS_run-1_ieeg.edf` = deposit file IED* (during tDCS). Mapping in `sub-01_scans.tsv`.
+- Each file is one uninterrupted 60-s segment (plain EDF, 60 records of 1 s), so `RecordingType` is `continuous`
+  (it was `epoched` before Oct 2026); the five segments are separate runs, not epochs of one recording.
 - 207 channels per file, all bipolar derivations between adjacent contacts (type SEEG, µV). The EDFs carry no
   annotations, so there are no events files; the discharges are not marked in the release.
 - `electrodes.tsv` (space-Other) lists the contact names found in the channel labels with n/a coordinates (none released)

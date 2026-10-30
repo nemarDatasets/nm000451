@@ -17,8 +17,7 @@
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
   "RecordingDuration": 60.0,
-  "RecordingType": "epoched",
-  "EpochLength": 60.0,
+  "RecordingType": "continuous",
   "iEEGPlacementScheme": "Depth electrodes A', B', C', P' (temporal pole, mesial and neocortical temporal lobe); H', I', L', O', R', S', T' (insular cortex and operculum); G', J', K', M', W', X' (mesial and neocortical frontal lobe), as stated in the record description.",
   "ElectricalStimulation": true,
   "ElectricalStimulationParameters": "Transcranial direct current stimulation: +1 mA at the anode (T7 scalp position), -1 mA at the cathode (C6 scalp position), 20 min total duration, two HD electrodes (12 mm external diameter, Soterix Medical), impedance < 5 kOhm (record description). Segment selected during tDCS."

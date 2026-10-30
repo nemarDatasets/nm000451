@@ -17,8 +17,7 @@
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
   "RecordingDuration": 60.0,
-  "RecordingType": "epoched",
-  "EpochLength": 60.0,
+  "RecordingType": "continuous",
   "iEEGPlacementScheme": "Depth electrodes A', B', C', P' (temporal pole, mesial and neocortical temporal lobe); H', I', L', O', R', S', T' (insular cortex and operculum); G', J', K', M', W', X' (mesial and neocortical frontal lobe), as stated in the record description.",
   "ElectricalStimulation": false,
   "ElectricalStimulationParameters": "n/a (segment outside tDCS)"

@@ -1,2 +1,3 @@
 1.0.0 2026-10-01
+  - (Oct 2026, external review by J. Gadonneix) ieeg.json: RecordingType continuous (each file is one uninterrupted 60-s segment), EpochLength removed.
   - Derivative BIDS-iEEG repackaging (de-identified EDF headers) of Mendeley Data doi:10.17632/3krd4hrk86.1 for NEMAR.
