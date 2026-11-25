@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Intracerebral epileptic discharges without and during concurrent tDCS in an epileptic patient: bipolar SEEG segments (Koessler-2023-transcranial-10.1016/j.brs.2023.03.040)",
+  "title": "Intracerebral epileptic discharges without and during concurrent tDCS in an epileptic patient: bipolar SEEG segments",
   "description": "This derivative dataset repackages five 60-second bipolar stereo-EEG (SEEG) segments from a single patient with refractory insulo-opercular epilepsy. Four segments contain epileptic discharges recorded outside transcranial direct current stimulation (tDCS), and one was recorded during concurrent tDCS (+1 mA anode at T7, -1 mA cathode at C6). The data were recorded at 1024 Hz across 207 bipolar channels and are released as EDF files with de-identified headers.",
   "methods_description": "SEEG was recorded at 1024 Hz with a 256-channel Micromed amplifier, using a white-matter contact as the reference. tDCS was delivered for 20 min through two 12 mm HD electrodes (Soterix Medical). The authors selected five 60 s segments containing epileptic discharges and exported them in a bipolar montage. Here, only the EDF headers were de-identified, and the data records were left unchanged.",
   "license": "CC-BY-4.0",

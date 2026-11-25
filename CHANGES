@@ -1,3 +1,7 @@
+1.0.1 2026-11-25
+  - Removed trailing citation slug from dataset_description.json Name (now 'Intracerebral epileptic discharges without and during concurrent tDCS in an epileptic patient: bipolar SEEG segments'); DOI and citation fields preserved unchanged.
+  - Zeroed time-of-day clock values in sub-01/sub-01_scans.tsv acq_time entries to T00:00:00 (retaining year-month precision with day 01 matching EDF headers).
+
 1.0.0 2026-10-01
   - (Oct 2026, external review by J. Gadonneix) ieeg.json: RecordingType continuous (each file is one uninterrupted 60-s segment), EpochLength removed.
   - Derivative BIDS-iEEG repackaging (de-identified EDF headers) of Mendeley Data doi:10.17632/3krd4hrk86.1 for NEMAR.

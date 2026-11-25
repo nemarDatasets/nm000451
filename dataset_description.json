@@ -1,5 +1,5 @@
 {
-  "Name": "Intracerebral epileptic discharges without and during concurrent tDCS in an epileptic patient: bipolar SEEG segments (Koessler-2023-transcranial-10.1016/j.brs.2023.03.040)",
+  "Name": "Intracerebral epileptic discharges without and during concurrent tDCS in an epileptic patient: bipolar SEEG segments",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -39,5 +39,6 @@
       "Version": "1.0.0",
       "Description": "EDF header de-identification only (patient field, recording field and start date day -> 01; duplicate labels suffixed ' #2'); data records byte-identical (SHA-256 checked). Sidecars added."
     }
-  ]
+  ],
+  "Version": "1.0.1"
 }
