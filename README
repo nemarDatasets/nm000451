@@ -37,7 +37,21 @@ monitoring; **the raw (referential, continuous) recording was not released.** To
   (channels.tsv says whether the two traces are identical). No sample value was changed, no filtering, resampling or
   re-referencing was applied.
 
+
+## Citation and contact
+
+Laurent Koessler, Samuel Louviot, Sophie Colnat-Coulbois, Louise Tyvaert, Louis Maillard. "Intracerebral epileptic discharges without and during concurrent tDCS (bipolar SEEG segments, derivative)". https://data.mendeley.com/datasets/3krd4hrk86/1. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source and licence
 Koessler, L., Louviot, S., Colnat-Coulbois, S., Tyvaert, L., Maillard, L. (2023). Intracerebral Epileptic Discharges Without
 and During Concurrent tDCS in an Epileptic Patient. Mendeley Data, V1. doi:10.17632/3krd4hrk86.1. Licence CC-BY-4.0 (kept).
 Funding (record): DrEAM (City College of New York, Universite de Lorraine); PhD grant, Conseil regional du Grand Est.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: n/a (record: informed consent; clinical trial NCT03644732).
+
+## At a glance
+
+- 1 participant(s); task(s): ied (conversion is signal-identical; details in Conversion below).
