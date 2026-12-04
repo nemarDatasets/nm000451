@@ -1,5 +1,5 @@
 {
-  "Name": "Intracerebral epileptic discharges without and during concurrent tDCS (bipolar SEEG segments, derivative)",
+  "Name": "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -40,5 +40,5 @@
       "Description": "EDF header de-identification only (patient field, recording field and start date day -> 01; duplicate labels suffixed ' #2'); data records byte-identical (SHA-256 checked). Sidecars added."
     }
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }

@@ -1,5 +1,8 @@
-# Intracerebral epileptic discharges without and during concurrent tDCS (bipolar SEEG segments, derivative)
+# Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient
 
+## What this dataset is
+
+BIDS (derivative) iEEG dataset: Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient. This deposit contains 1 participant(s); 5 iEEG recording(s); task(s): ied. Source record: https://data.mendeley.com/datasets/3krd4hrk86/1.
 **This is a DERIVATIVE dataset.** It repackages the five EDF files of the Mendeley Data record
 doi:10.17632/3krd4hrk86.1 (Koessler, Louviot, Colnat-Coulbois, Tyvaert, Maillard; Universite de Lorraine / CHU de Nancy;
 CC-BY-4.0). These are **five 60-second bipolar SEEG segments selected by the authors** from one patient's intracerebral
@@ -25,7 +28,7 @@ monitoring; **the raw (referential, continuous) recording was not released.** To
 - 207 channels per file, all bipolar derivations between adjacent contacts (type SEEG, µV). The EDFs carry no
   annotations, so there are no events files; the discharges are not marked in the release.
 - `electrodes.tsv` (space-Other) lists the contact names found in the channel labels with n/a coordinates (none released)
-  and the electrode-level target stated by the record. `sourcedata/figure2_electrode_positions.jpg` is the authors' figure
+  and the electrode-level target stated by the record. `upstream figure2_electrode_positions.jpg (omitted from this NEMAR deposit)` is the authors' figure
   of electrode positions (byte-identical; renamed).
 
 ## Changes made here (CC-BY "indicate if changes were made")
@@ -40,7 +43,7 @@ monitoring; **the raw (referential, continuous) recording was not released.** To
 
 ## Citation and contact
 
-Laurent Koessler, Samuel Louviot, Sophie Colnat-Coulbois, Louise Tyvaert, Louis Maillard. "Intracerebral epileptic discharges without and during concurrent tDCS (bipolar SEEG segments, derivative)". https://data.mendeley.com/datasets/3krd4hrk86/1. This deposit is a signal-identical BIDS conversion of that release.
+Laurent Koessler, Samuel Louviot, Sophie Colnat-Coulbois, Louise Tyvaert, Louis Maillard. "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient". https://data.mendeley.com/datasets/3krd4hrk86/1. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source and licence
 Koessler, L., Louviot, S., Colnat-Coulbois, S., Tyvaert, L., Maillard, L. (2023). Intracerebral Epileptic Discharges Without
@@ -49,9 +52,13 @@ Funding (record): DrEAM (City College of New York, Universite de Lorraine); PhD 
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: n/a (record: informed consent; clinical trial NCT03644732).
 
 ## At a glance
 
 - 1 participant(s); task(s): ied (conversion is signal-identical; details in Conversion below).
+
+## Conversion
+
+Converted to BIDS iEEG (`DatasetType`: `derivative`) using Authors' segment selection and bipolar export (data authors), NEMAR iEEG repackaging (f2_convert_tdcs.py) without altering the underlying signal values. Sidecar sampling frequency: 1024.0 Hz.
