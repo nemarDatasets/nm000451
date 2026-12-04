@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient",
-  "description": "Five 60-second bipolar stereo-EEG (SEEG) segments from a single patient with refractory insulo-opercular epilepsy, containing epileptic discharges recorded outside (four segments) and during (one segment) concurrent transcranial direct current stimulation (tDCS). The segments were selected by the original authors from intracerebral monitoring and are repackaged here in BIDS iEEG format as a derivative with de-identified EDF headers. The raw referential continuous recording was not released.",
-  "methods_description": "SEEG was recorded at 1024 Hz with a 256-channel Micromed SD LTM 256 amplifier, referenced to a white-matter contact. tDCS delivered +1 mA at the anode (T7) and -1 mA at the cathode (C6) for 20 min using two 12 mm HD electrodes (Soterix Medical). The authors selected five 60-s segments containing epileptic discharges and exported them in a bipolar montage as EDF.",
+  "description": "Five 60-second bipolar stereo-EEG (SEEG) segments from a single 19-year-old female patient with refractory insulo-opercular epilepsy, containing ictal epileptic discharges recorded outside (four segments) and during (one segment) concurrent transcranial direct current stimulation (tDCS). Data were recorded at 1024 Hz from intracerebral electrodes targeting temporal, insular, opercular and frontal regions. This BIDS derivative repackages the Mendeley Data release with de-identified EDF headers and unchanged signal values.",
+  "methods_description": "Intracerebral recordings were acquired at 1024 Hz with a 256-channel Micromed SD LTM 256 amplifier, referenced to a white-matter contact. tDCS was delivered at +1 mA (anode T7) and -1 mA (cathode C6) for 20 minutes through two 12 mm HD electrodes (Soterix Medical). The authors selected five 60-s segments with epileptic discharges and exported them in a bipolar montage.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,15 +15,10 @@
   },
   "keywords": [
     {
-      "term": "SEEG"
-    },
-    {
       "term": "intracranial EEG"
     },
     {
-      "term": "Transcranial Direct Current Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
+      "term": "stereo-EEG"
     },
     {
       "term": "Epilepsy",
@@ -31,10 +26,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "epileptic discharges"
+      "term": "Transcranial Direct Current Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
     },
     {
-      "term": "insular cortex"
+      "term": "interictal epileptic discharges"
+    },
+    {
+      "term": "insulo-opercular epilepsy"
     }
   ],
   "related_identifiers": [
@@ -76,12 +76,11 @@
   ],
   "formats": [
     ".edf",
-    ".jpg",
     ".json",
     ".md",
     ".py",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "06c92d898117e207730e1f0ad11b5529056028a0b07aa411a6bfa0ed5d6899ce"
+  "source_hash": "45a8418fdf67eb56585455d8fe575316c19cf8a70aaed0f95b310c7297b1eb5b"
 }
