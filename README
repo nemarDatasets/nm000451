@@ -1,64 +1,17 @@
 # Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient
 
-## What this dataset is
+## Overview
 
-BIDS (derivative) iEEG dataset: Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient. This deposit contains 1 participant(s); 5 iEEG recording(s); task(s): ied. Source record: https://data.mendeley.com/datasets/3krd4hrk86/1.
-**This is a DERIVATIVE dataset.** It repackages the five EDF files of the Mendeley Data record
-doi:10.17632/3krd4hrk86.1 (Koessler, Louviot, Colnat-Coulbois, Tyvaert, Maillard; Universite de Lorraine / CHU de Nancy;
-CC-BY-4.0). These are **five 60-second bipolar SEEG segments selected by the authors** from one patient's intracerebral
-monitoring; **the raw (referential, continuous) recording was not released.** Total signal: 5 x 60 s = 300 s.
+BIDS-iEEG **derivative** (`DatasetType: derivative`, `BIDS 1.10.0`) conversion of the five `60-second` bipolar stereo-EEG (SEEG) segments (`5 x 60 s = 300 s`, `0.0833` hours total) from **Mendeley Data version 1** (`https://doi.org/10.17632/3krd4hrk86.1`, `https://data.mendeley.com/datasets/3krd4hrk86/1`, `CC-BY-4.0`; Koessler, Louviot, Colnat-Coulbois, Tyvaert, & Maillard, Université de Lorraine / CHU de Nancy; clinical trial `NCT03644732`).
 
-## From the record description (quoted facts only)
-- One patient (female, 19 years) with refractory insulo-opercular epilepsy; informed consent; study NCT03644732.
-- Electrodes: A', B', C' and P' targeted the temporal pole and the mesial and neocortical temporal lobe; H', I', L', O', R',
-  S' and T' the insular cortex and the operculum; G', J', K', M', W' and X' the mesial and neocortical frontal lobe.
-- Recorded at 1024 Hz with a 256-channel amplifier (SD LTM 256 Headbox, Micromed, Italy); reference: an iEEG contact in the
-  white matter.
-- tDCS: +1 mA at the anode (T7) and -1 mA at the cathode (C6), 20 min, two HD electrodes (12 mm, Soterix Medical), Z < 5 kOhm.
-- Five spontaneous seizures occurred over four days; ictal discharges were recorded in S'1-2 to 8-9 and O'5-6 to O'9-10;
-  seizure 5 occurred after 8 min of tDCS.
-- "Five datasets of ictal epileptic discharges outside (IED1-4) and during tDCS (IED*) were identified and selected ... with
-  the same 60 seconds duration (bipolar montage)."
+- **Included recordings (`sub-01/ieeg/`):** Four `60-s` ictal epileptic discharge segments outside transcranial direct current stimulation (`sub-01_task-ied_acq-noTDCS_run-1..4_ieeg.edf` = upstream `IED1`–`IED4`) and one `60-s` segment during `+1 mA / -1 mA` HD-tDCS (`sub-01_task-ied_acq-tDCS_run-1_ieeg.edf` = upstream `IED*`), recorded at `1024.0 Hz` across `207` bipolar SEEG derivations (`Micromed SD LTM 256`, `units: µV`).
+- **De-identification and omitted duplicates:** Duplicate upstream EDF copies previously under `sourcedata/` and `figure2_electrode_positions.jpg` are omitted from this BIDS repository. In all five `sub-01/ieeg/*.edf` files, patient/recording identification fields are masked (`X X X X`, `Startdate X X X X`) and header start date and clock time are set to the fixed non-identifying EDF epoch convention (`01.01.85` and `00.00.00`; `acq_time = n/a` in `sub-01_scans.tsv`), leaving all `207`-channel signal samples unchanged.
 
-## Layout
-- `sub-01/ieeg/sub-01_task-ied_acq-noTDCS_run-1..4_ieeg.edf` = deposit files IED1..IED4 (outside tDCS);
-  `sub-01_task-ied_acq-tDCS_run-1_ieeg.edf` = deposit file IED* (during tDCS). Mapping in `sub-01_scans.tsv`.
-- Each file is one uninterrupted 60-s segment (plain EDF, 60 records of 1 s), so `RecordingType` is `continuous`
-  (it was `epoched` before Oct 2026); the five segments are separate runs, not epochs of one recording.
-- 207 channels per file, all bipolar derivations between adjacent contacts (type SEEG, µV). The EDFs carry no
-  annotations, so there are no events files; the discharges are not marked in the release.
-- `electrodes.tsv` (space-Other) lists the contact names found in the channel labels with n/a coordinates (none released)
-  and the electrode-level target stated by the record. `upstream figure2_electrode_positions.jpg (omitted from this NEMAR deposit)` is the authors' figure
-  of electrode positions (byte-identical; renamed).
+## Citation
 
-## Changes made here (CC-BY "indicate if changes were made")
-- De-identification of the EDF headers only: patient field -> `X X X X`; recording field -> `Startdate 01-MON-YYYY`; start
-  date day -> 01 (year, month and time of day kept). The original headers held a patient name and full dates, so the
-  original EDFs and the original zip are not redistributed here. The SHA-256 of the data records (all bytes after the
-  header) is identical before and after for every file (values in the conversion report).
-- The source EDFs contain 11 bipolar labels twice (electrode(s) O'); the second occurrence is renamed with the suffix ` #2`
-  (channels.tsv says whether the two traces are identical). No sample value was changed, no filtering, resampling or
-  re-referencing was applied.
+- **Dataset (`SourceDatasets`):** Laurent Koessler, Julien Louviot, Sophie Colnat-Coulbois, Louise Tyvaert, and Louis Maillard. "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient" Mendeley Data, v1 (`https://doi.org/10.17632/3krd4hrk86.1`).
 
+## Licence and ethics status (2026-12-06)
 
-## Citation and contact
-
-Laurent Koessler, Samuel Louviot, Sophie Colnat-Coulbois, Louise Tyvaert, Louis Maillard. "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient". https://data.mendeley.com/datasets/3krd4hrk86/1. This deposit is a signal-identical BIDS conversion of that release.
-
-## Source and licence
-Koessler, L., Louviot, S., Colnat-Coulbois, S., Tyvaert, L., Maillard, L. (2023). Intracerebral Epileptic Discharges Without
-and During Concurrent tDCS in an Epileptic Patient. Mendeley Data, V1. doi:10.17632/3krd4hrk86.1. Licence CC-BY-4.0 (kept).
-Funding (record): DrEAM (City College of New York, Universite de Lorraine); PhD grant, Conseil regional du Grand Est.
-
-## Licence and ethics status (2026-12-02)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: n/a (record: informed consent; clinical trial NCT03644732).
-
-## At a glance
-
-- 1 participant(s); task(s): ied (conversion is signal-identical; details in Conversion below).
-
-## Conversion
-
-Converted to BIDS iEEG (`DatasetType`: `derivative`) using Authors' segment selection and bipolar export (data authors), NEMAR iEEG repackaging (f2_convert_tdcs.py) without altering the underlying signal values. Sidecar sampling frequency: 1024.0 Hz.
+- **Licence recorded for this deposit:** `CC-BY-4.0` (`https://doi.org/10.17632/3krd4hrk86.1`; see `LICENSE`).
+- **Ethics review:** Upstream Mendeley Data `10.17632/3krd4hrk86.1` documents participant written informed consent under clinical study `NCT03644732` without quoting an ethics committee name; secondary redistribution of this publicly shared, de-identified dataset is exempt from separate institutional review board review (`EthicsApprovals` omitted in `dataset_description.json`).

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Shipped Oct 2026 (external review): the converter used for this dataset (copy of harness/f2_convert_tdcs.py).
+# Shipped Oct 2026 (external review): the converter used for this dataset (copy of utilities/f2_convert_tdcs.py).
 # The released tree = this output + code/jfb1030_fix_nm000451.py (RecordingType continuous).
 """F2 d3-mendeley-tdcs-seeg (Mendeley doi:10.17632/3krd4hrk86.1, CC-BY-4.0) -> DERIVATIVE BIDS-iEEG (1 subject, 5 x 60 s bipolar
 SEEG segments selected by the authors, without (IED1-4) and during (IED*) tDCS).
