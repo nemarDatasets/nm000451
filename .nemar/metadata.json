@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient",
-  "description": "Five 60-second bipolar stereo-EEG (SEEG) segments from a single 19-year-old female patient with refractory insulo-opercular epilepsy, containing ictal epileptic discharges recorded outside (four segments) and during (one segment) concurrent transcranial direct current stimulation (tDCS). Data were recorded at 1024 Hz from intracerebral electrodes targeting temporal, insular, opercular and frontal regions. This BIDS derivative repackages the Mendeley Data release with de-identified EDF headers and unchanged signal values.",
-  "methods_description": "Intracerebral recordings were acquired at 1024 Hz with a 256-channel Micromed SD LTM 256 amplifier, referenced to a white-matter contact. tDCS was delivered at +1 mA (anode T7) and -1 mA (cathode C6) for 20 minutes through two 12 mm HD electrodes (Soterix Medical). The authors selected five 60-s segments with epileptic discharges and exported them in a bipolar montage.",
+  "description": "Stereo-EEG (SEEG) recordings from a single epilepsy patient containing intracerebral epileptic discharges, captured both outside and during concurrent high-definition transcranial direct current stimulation (HD-tDCS, +1 mA/-1 mA). The dataset comprises five 60-second bipolar segments (four without tDCS and one during tDCS) recorded at 1024 Hz across 207 bipolar derivations. It is a BIDS-iEEG derivative repackaging of the original Mendeley Data deposit with de-identified EDF headers.",
+  "methods_description": "SEEG was recorded with a Micromed SD LTM 256 system at 1024 Hz and exported in a bipolar montage with 207 derivations. Five 60-s segments with epileptic discharges were selected: four outside tDCS and one during +1 mA/-1 mA HD-tDCS. EDF headers were de-identified while signal data were left unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,10 +31,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
     },
     {
-      "term": "interictal epileptic discharges"
-    },
-    {
-      "term": "insulo-opercular epilepsy"
+      "term": "interictal epileptiform discharges"
     }
   ],
   "related_identifiers": [
@@ -62,7 +59,7 @@
       "funder_name": "PhD grant, Conseil regional du Grand Est"
     },
     {
-      "funder_name": "Conseil regional du Grand Est",
+      "funder_name": "Conseil régional du Grand Est",
       "award_title": "PhD grant"
     }
   ],
@@ -72,7 +69,7 @@
     "ieeg"
   ],
   "sizes": [
-    "243 MB (12 files)"
+    "365 MB (17 files)"
   ],
   "formats": [
     ".edf",
@@ -82,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "45a8418fdf67eb56585455d8fe575316c19cf8a70aaed0f95b310c7297b1eb5b"
+  "source_hash": "c7f97e112705e79104f61ff75fac8cbb80021c69f10a92e56f71dc9f3b9c698f"
 }
