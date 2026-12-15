@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient",
-  "description": "Stereo-EEG (SEEG) recordings from a single epilepsy patient containing intracerebral epileptic discharges, captured both outside and during concurrent high-definition transcranial direct current stimulation (HD-tDCS, +1 mA/-1 mA). The dataset comprises five 60-second bipolar segments (four without tDCS and one during tDCS) recorded at 1024 Hz across 207 bipolar derivations. It is a BIDS-iEEG derivative repackaging of the original Mendeley Data deposit with de-identified EDF headers.",
-  "methods_description": "SEEG was recorded with a Micromed SD LTM 256 system at 1024 Hz and exported in a bipolar montage with 207 derivations. Five 60-s segments with epileptic discharges were selected: four outside tDCS and one during +1 mA/-1 mA HD-tDCS. EDF headers were de-identified while signal data were left unchanged.",
+  "description": "Stereo-EEG recordings from a single epilepsy patient, containing five 60-second bipolar segments with intracerebral epileptic discharges. Four segments were recorded outside transcranial direct current stimulation (tDCS) and one was recorded during concurrent HD-tDCS. Data were sampled at 1024 Hz across 207 bipolar derivations and are repackaged in BIDS-iEEG format as a derivative of the Mendeley Data deposit.",
+  "methods_description": "SEEG was recorded with a Micromed SD LTM 256 system at 1024 Hz in a bipolar montage with 207 derivations. Five 60-s segments with epileptic discharges were selected, four outside tDCS and one during +1 mA/-1 mA HD-tDCS, and exported as EDF. EDF headers were de-identified and the signal data left unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,7 +31,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
     },
     {
-      "term": "interictal epileptiform discharges"
+      "term": "interictal epileptic discharges"
     }
   ],
   "related_identifiers": [
@@ -59,7 +59,7 @@
       "funder_name": "PhD grant, Conseil regional du Grand Est"
     },
     {
-      "funder_name": "Conseil régional du Grand Est",
+      "funder_name": "Conseil regional du Grand Est",
       "award_title": "PhD grant"
     }
   ],
@@ -79,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c7f97e112705e79104f61ff75fac8cbb80021c69f10a92e56f71dc9f3b9c698f"
+  "source_hash": "4b7f1019408d4e72060bf1e3dc86fce75ace3937fd453fa07a5bcfd962e9fe74"
 }
