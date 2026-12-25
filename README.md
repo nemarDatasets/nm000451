@@ -6,7 +6,7 @@ This is a **derivative** BIDS-iEEG dataset. It repackages five 60-second stereo-
 
 - 1 participant (`sub-01`: female, 19 years, refractory insulo-opercular epilepsy) and 5 EDF recordings, 300 s in total.
 - 207 bipolar SEEG channels per recording, sampled at 1024 Hz, in µV.
-- Task label `ied`: segments containing ictal epileptic discharges, taken from clinical SEEG monitoring. The participant performed no task.
+- Task label `ied`: segments containing ictal epileptic discharges, taken from clinical SEEG monitoring. The label describes the discharges in the selected segments.
 
 | Recording (`sub-01/ieeg/`) | File in the source record | Condition |
 |---|---|---|
@@ -16,7 +16,7 @@ This is a **derivative** BIDS-iEEG dataset. It repackages five 60-second stereo-
 | `sub-01_task-ied_acq-noTDCS_run-4_ieeg.edf` | IED4 | outside tDCS |
 | `sub-01_task-ied_acq-tDCS_run-1_ieeg.edf` | IED* | during tDCS |
 
-There are no events files, because the source marks neither the discharges nor the stimulation onset. The source gives no electrode coordinates, so `electrodes.tsv` lists contact names with `n/a` positions and the target region stated for each electrode.
+The EDFs contain no event annotations. The study reports that the fifth seizure occurred eight minutes into stimulation, but gives no onset sample within the selected segment. The source gives no electrode coordinates, so `electrodes.tsv` lists contact names with `n/a` positions and the target region stated for each electrode.
 
 ## Acquisition (from the source record)
 
@@ -25,14 +25,18 @@ There are no events files, because the source marks neither the discharges nor t
 
 ## De-identification and changes from the source
 
-- In all five EDF files the patient field is `X X X X`, the recording field is `Startdate X X X X`, the start date is `01.01.85` and the start time is `00.00.00`. These are fixed placeholders, not acquisition dates. `acq_time` in `sub-01_scans.tsv` is `n/a`. The real dates and clock times are not given anywhere in the current files, and the order of the recordings in time is not stated.
+- In all five EDF files the patient field is `X X X X`, the recording field is `Startdate X X X X`, the start date is `01.01.85` and the start time is `00.00.00`. These are fixed placeholders, not acquisition dates. `acq_time` in `sub-01_scans.tsv` is `n/a`. Earlier revisions retained partial acquisition dates and times.
 - Signal samples and timing within each recording are unchanged: no filtering, resampling or re-referencing was applied here.
 - Eleven channel labels on electrode O' occur twice in the source files with identical traces. The second occurrence has the suffix ` #2`.
-- Not included: the original source files and the authors' figure of the electrode positions. There is no `sourcedata/` folder. Both remain available from the source record.
+- Not included: the original ZIP archive and the authors' electrode figure (MOS_CA_Figure2.jpg). There is no `sourcedata/` folder. The five EDFs in the archive are all represented here.
+
+## Quality control
+
+The [NeuralReport summary](derivatives/neuralreport/report.html) covers the converted recordings.
 
 ## Ethics
 
-The source record states: "She gave informed consent to participate in this study (NCT03644732)." The related paper (Koessler et al. 2023, listed below) gives the same consent statement. Neither names an ethics committee or an approval number, so `EthicsApprovals` is omitted from `dataset_description.json`.
+The Mendeley Data record and the related Brain Stimulation paper both state, “She gave informed consent to participate in this study (NCT03644732).”
 
 ## Source
 

@@ -1,6 +1,6 @@
 {
   "TaskName": "ied",
-  "TaskDescription": "Resting clinical SEEG monitoring; 60-s segments containing epileptic discharges selected by the authors, outside tDCS (file IED4 in the deposit).",
+  "TaskDescription": "Clinical SEEG monitoring; 60-s segments containing epileptic discharges selected by the authors, outside tDCS (file IED4 in the deposit).",
   "SamplingFrequency": 1024.0,
   "PowerLineFrequency": "n/a",
   "SoftwareFilters": "n/a",

@@ -1,3 +1,6 @@
+1.0.7	2026-12-25
+  - Added NeuralReport and clarified the five-segment derivative scope, consent quotation and timestamp history. Removed an unsupported resting-state description from the recording sidecars.
+
 1.0.6	2026-12-25
   - README rewritten (now README.md): corrected an author's first name, listed each recording with its source file, described the EDF header treatment, and added Ethics and Source sections. Removed an unsupported statement about ethics review exemption.
   - Corrected sidecar text that still described the earlier date treatment (scans.json) or pointed to a figure that is not included (coordsystem.json).
