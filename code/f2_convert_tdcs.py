@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Shipped Oct 2026 (external review): the converter used for this dataset (copy of utilities/f2_convert_tdcs.py).
-# The released tree = this output + code/jfb1030_fix_nm000451.py (RecordingType continuous).
+# Historical converter. See code/README.md for subsequent header changes.
 """F2 d3-mendeley-tdcs-seeg (Mendeley doi:10.17632/3krd4hrk86.1, CC-BY-4.0) -> DERIVATIVE BIDS-iEEG (1 subject, 5 x 60 s bipolar
 SEEG segments selected by the authors, without (IED1-4) and during (IED*) tDCS).
 
@@ -154,7 +154,7 @@ rep["figure_sha256"] = sha(open(figs[0], "rb").read())
 
 AUTH = ["Laurent Koessler", "Samuel Louviot", "Sophie Colnat-Coulbois", "Louise Tyvaert", "Louis Maillard"]
 wjson(f"{OUT}/dataset_description.json", {
-    "Name": "Intracerebral epileptic discharges without and during concurrent tDCS in an epileptic patient (bipolar SEEG segments, derivative)",
+    "Name": "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient",
     "BIDSVersion": "1.10.0", "DatasetType": "derivative", "License": "CC-BY-4.0", "Authors": AUTH,
     "HowToAcknowledge": "Cite the data: Koessler, L. et al. (2023), 'Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient', Mendeley Data, V1, doi:10.17632/3krd4hrk86.1.",
     "Funding": ["DrEAM (City College of New York; Universite de Lorraine)", "PhD grant, Conseil regional du Grand Est"],
@@ -164,7 +164,7 @@ wjson(f"{OUT}/dataset_description.json", {
     "GeneratedBy": [
         {"Name": "Authors' segment selection and bipolar export (data authors)", "Description": "Per the record: five 60-s segments with epileptic discharges, outside (IED1-4) and during tDCS (IED*), selected and exported in a bipolar montage as EDF (1024 Hz). Raw referential recordings not released."},
         {"Name": "NEMAR iEEG repackaging (f2_convert_tdcs.py)", "Version": "1.0.0", "Description": "EDF header de-identification only (patient field, recording field and start date day -> 01; duplicate labels suffixed ' #2'); data records byte-identical (SHA-256 checked). Sidecars added."}]})
-README = f"""# Intracerebral epileptic discharges without and during concurrent tDCS (bipolar SEEG segments, derivative)
+README = f"""# Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient
 
 **This is a DERIVATIVE dataset.** It repackages the five EDF files of the Mendeley Data record
 doi:10.17632/3krd4hrk86.1 (Koessler, Louviot, Colnat-Coulbois, Tyvaert, Maillard; Universite de Lorraine / CHU de Nancy;

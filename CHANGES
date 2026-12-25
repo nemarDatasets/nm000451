@@ -1,3 +1,6 @@
+1.0.8	2026-12-25
+  - Updated the historical converter template to use the Mendeley title and renamed the recording-type helper. No signal or sidecar changes.
+
 1.0.7	2026-12-25
   - Added NeuralReport and clarified the five-segment derivative scope, consent quotation and timestamp history. Removed an unsupported resting-state description from the recording sidecars.
 
