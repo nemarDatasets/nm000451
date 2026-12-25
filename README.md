@@ -1,0 +1,40 @@
+# Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient
+
+This is a **derivative** BIDS-iEEG dataset. It repackages five 60-second stereo-EEG (SEEG) segments from one patient, published by Koessler, Louviot, Colnat-Coulbois, Tyvaert and Maillard on Mendeley Data (version 1, https://doi.org/10.17632/3krd4hrk86.1). The authors selected the segments and exported them in a bipolar montage. The continuous recording with its original reference was not released.
+
+## Contents
+
+- 1 participant (`sub-01`: female, 19 years, refractory insulo-opercular epilepsy) and 5 EDF recordings, 300 s in total.
+- 207 bipolar SEEG channels per recording, sampled at 1024 Hz, in µV.
+- Task label `ied`: segments containing ictal epileptic discharges, taken from clinical SEEG monitoring. The participant performed no task.
+
+| Recording (`sub-01/ieeg/`) | File in the source record | Condition |
+|---|---|---|
+| `sub-01_task-ied_acq-noTDCS_run-1_ieeg.edf` | IED1 | outside tDCS |
+| `sub-01_task-ied_acq-noTDCS_run-2_ieeg.edf` | IED2 | outside tDCS |
+| `sub-01_task-ied_acq-noTDCS_run-3_ieeg.edf` | IED3 | outside tDCS |
+| `sub-01_task-ied_acq-noTDCS_run-4_ieeg.edf` | IED4 | outside tDCS |
+| `sub-01_task-ied_acq-tDCS_run-1_ieeg.edf` | IED* | during tDCS |
+
+There are no events files, because the source marks neither the discharges nor the stimulation onset. The source gives no electrode coordinates, so `electrodes.tsv` lists contact names with `n/a` positions and the target region stated for each electrode.
+
+## Acquisition (from the source record)
+
+- Amplifier: 256-channel Micromed SD LTM 256 Headbox. The recording reference was an iEEG contact in the white matter.
+- tDCS: +1 mA at the anode (T7) and -1 mA at the cathode (C6) for 20 minutes, through two HD electrodes (12 mm external diameter, Soterix Medical).
+
+## De-identification and changes from the source
+
+- In all five EDF files the patient field is `X X X X`, the recording field is `Startdate X X X X`, the start date is `01.01.85` and the start time is `00.00.00`. These are fixed placeholders, not acquisition dates. `acq_time` in `sub-01_scans.tsv` is `n/a`. The real dates and clock times are not given anywhere in the current files, and the order of the recordings in time is not stated.
+- Signal samples and timing within each recording are unchanged: no filtering, resampling or re-referencing was applied here.
+- Eleven channel labels on electrode O' occur twice in the source files with identical traces. The second occurrence has the suffix ` #2`.
+- Not included: the original source files and the authors' figure of the electrode positions. There is no `sourcedata/` folder. Both remain available from the source record.
+
+## Ethics
+
+The source record states: "She gave informed consent to participate in this study (NCT03644732)." It does not name an ethics committee or an approval number, so `EthicsApprovals` is omitted from `dataset_description.json`.
+
+## Source
+
+- Koessler L, Louviot S, Colnat-Coulbois S, Tyvaert L, Maillard L. Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient. Mendeley Data, V1. https://doi.org/10.17632/3krd4hrk86.1 (record page: https://data.mendeley.com/datasets/3krd4hrk86/1). Please cite this record when using the data.
+- Licence: CC BY 4.0, unchanged from the source record; see `LICENSE`.

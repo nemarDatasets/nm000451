@@ -35,8 +35,8 @@
     {
       "Name": "NEMAR iEEG repackaging (f2_convert_tdcs.py)",
       "Version": "1.0.0",
-      "Description": "EDF header de-identification only (patient field, recording field and start date day -> 01; duplicate labels suffixed ' #2'); data records byte-identical (SHA-256 checked). Sidecars added."
+      "Description": "EDF header de-identification only: patient and recording fields masked, header start date and clock time replaced by the fixed values 01.01.85 and 00.00.00, 11 repeated channel labels suffixed ' #2'. Signal samples unchanged. Sidecars added."
     }
   ],
-  "Version": "1.0.5"
+  "Version": "1.0.6"
 }

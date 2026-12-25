@@ -1,6 +1,6 @@
 {
   "acq_time": {
-    "Description": "EDF start date/time; the day of month is set to 01 for de-identification (year, month and time of day kept)"
+    "Description": "Always n/a: the acquisition date and clock time are withheld for de-identification (the EDF headers hold the fixed values 01.01.85 and 00.00.00)"
   },
   "source_file": {
     "Description": "file name in the deposit zip 'IED during and outside tDCS.zip'"

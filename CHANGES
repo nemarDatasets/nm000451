@@ -1,19 +1,26 @@
-1.0.5 2026-12-15
+1.0.6	2026-12-25
+  - README rewritten (now README.md): corrected an author's first name, listed each recording with its source file, described the EDF header treatment, and added Ethics and Source sections. Removed an unsupported statement about ethics review exemption.
+  - Corrected sidecar text that still described the earlier date treatment (scans.json) or pointed to a figure that is not included (coordsystem.json).
+  - participants.json: added participant_id.
+  - code/README.md: states how the released files differ from the direct output of the scripts.
+  - LICENSE: official CC-BY-4.0 text.
+
+1.0.5	2026-12-15
   - Update metadata date.
 
-1.0.4 2026-12-06
+1.0.4	2026-12-06
   - Replaced calendar acquisition dates and clock times in all five sub-01/ieeg/*.edf headers with the fixed non-identifying convention (Startdate X X X X, startdate 01.01.85, starttime 00.00.00; signal samples unchanged) and omitted the duplicate EDF copies under sourcedata/.
   - Updated README and dataset_description.json to document the EDF header anonymization, omitted placeholder EthicsApprovals string, and added LICENSE (CC-BY-4.0).
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
-1.0.3 2026-12-04
+1.0.3	2026-12-04
   - removed 1 auxiliary document/image/debris file(s).
   - generated factual overview section from dataset metadata.
   - generated factual conversion section from dataset metadata.
   - repaired false no-licence boilerplate for open SPDX licence.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-12-02
+1.0.2	2026-12-02
   - Enrichment: Name 'Intracerebral epileptic discharges without and during concurrent tDCS in an epileptic patient: bipolar SEEG segments' -> author title.
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
@@ -21,10 +28,10 @@
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
 
-1.0.1 2026-11-25
+1.0.1	2026-11-25
   - Removed trailing citation slug from dataset_description.json Name (now 'Intracerebral epileptic discharges without and during concurrent tDCS in an epileptic patient: bipolar SEEG segments'); DOI and citation fields preserved unchanged.
   - Zeroed time-of-day clock values in sub-01/sub-01_scans.tsv acq_time entries to T00:00:00 (retaining year-month precision with day 01 matching EDF headers).
 
-1.0.0 2026-10-01
+1.0.0	2026-10-01
   - (Oct 2026, external review by J. Gadonneix) ieeg.json: RecordingType continuous (each file is one uninterrupted 60-s segment), EpochLength removed.
   - Derivative BIDS-iEEG repackaging (de-identified EDF headers) of Mendeley Data doi:10.17632/3krd4hrk86.1 for NEMAR.

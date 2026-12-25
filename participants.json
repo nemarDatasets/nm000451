@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Participant label of this dataset; the source record describes one patient"
+  },
   "sex": {
     "Description": "record description ('female')",
     "Levels": {

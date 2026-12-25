@@ -194,7 +194,7 @@ monitoring; **the raw (referential, continuous) recording was not released.** To
 
 ## Changes made here (CC-BY "indicate if changes were made")
 - De-identification of the EDF headers only: patient field -> `X X X X`; recording field -> `Startdate 01-MON-YYYY`; start
-  date day -> 01 (year, month and time of day kept). The original headers held a patient name and full dates, so the
+  date day -> 01 (year, month and time of day kept). The original headers held identifying fields and full dates, so the
   original EDFs and the original zip are not redistributed here. The SHA-256 of the data records (all bytes after the
   header) is identical before and after for every file (values in the conversion report).
 - The source EDFs contain {len(rep['files'][0]['duplicates'])} bipolar labels twice (electrode(s) {', '.join(sorted({k.split('_')[0] for k in rep['files'][0]['duplicates']}))}); the second occurrence is renamed with the suffix ` #2`
