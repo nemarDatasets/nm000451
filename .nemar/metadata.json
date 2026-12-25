@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient",
-  "description": "Stereo-EEG recordings from a single epilepsy patient, containing five 60-second bipolar segments with intracerebral epileptic discharges. Four segments were recorded outside transcranial direct current stimulation (tDCS) and one was recorded during concurrent HD-tDCS. Data were sampled at 1024 Hz across 207 bipolar derivations and are repackaged in BIDS-iEEG format as a derivative of the Mendeley Data deposit.",
-  "methods_description": "SEEG was recorded with a Micromed SD LTM 256 system at 1024 Hz in a bipolar montage with 207 derivations. Five 60-s segments with epileptic discharges were selected, four outside tDCS and one during +1 mA/-1 mA HD-tDCS, and exported as EDF. EDF headers were de-identified and the signal data left unchanged.",
+  "description": "This derivative BIDS-iEEG dataset contains five 60-second stereo-EEG segments from a single patient with refractory insulo-opercular epilepsy. Four segments were recorded outside transcranial direct current stimulation (tDCS) and one during concurrent tDCS. Recordings are exported in a bipolar montage (207 channels, 1024 Hz) as EDF files, and the headers are de-identified. The dataset is repackaged from the original Mendeley Data record.",
+  "methods_description": "Clinical SEEG was recorded with a 256-channel Micromed SD LTM 256 Headbox, with a white-matter contact as the recording reference. tDCS was delivered at +1 mA at the anode (T7) and -1 mA at the cathode (C6) for 20 minutes through two HD electrodes (Soterix Medical). The authors selected five 60-s segments containing epileptic discharges and exported them in a bipolar montage.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,17 +21,17 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
       "term": "Transcranial Direct Current Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
     },
     {
-      "term": "interictal epileptic discharges"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "interictal epileptiform discharges"
     }
   ],
   "related_identifiers": [
@@ -79,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4b7f1019408d4e72060bf1e3dc86fce75ace3937fd453fa07a5bcfd962e9fe74"
+  "source_hash": "d1c791efde35a4075181e0e763f567de249ed901e430e11940fd926a0afc0a43"
 }
