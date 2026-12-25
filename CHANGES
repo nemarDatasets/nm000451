@@ -3,6 +3,7 @@
   - Corrected sidecar text that still described the earlier date treatment (scans.json) or pointed to a figure that is not included (coordsystem.json).
   - participants.json: added participant_id.
   - code/README.md: states how the released files differ from the direct output of the scripts.
+  - Added the related paper (Brain Stimulation 2023) to the README and ReferencesAndLinks.
   - LICENSE: official CC-BY-4.0 text.
 
 1.0.5	2026-12-15

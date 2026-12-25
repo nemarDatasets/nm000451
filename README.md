@@ -32,9 +32,10 @@ There are no events files, because the source marks neither the discharges nor t
 
 ## Ethics
 
-The source record states: "She gave informed consent to participate in this study (NCT03644732)." It does not name an ethics committee or an approval number, so `EthicsApprovals` is omitted from `dataset_description.json`.
+The source record states: "She gave informed consent to participate in this study (NCT03644732)." The related paper (Koessler et al. 2023, listed below) gives the same consent statement. Neither names an ethics committee or an approval number, so `EthicsApprovals` is omitted from `dataset_description.json`.
 
 ## Source
 
 - Koessler L, Louviot S, Colnat-Coulbois S, Tyvaert L, Maillard L. Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient. Mendeley Data, V1. https://doi.org/10.17632/3krd4hrk86.1 (record page: https://data.mendeley.com/datasets/3krd4hrk86/1). Please cite this record when using the data.
+- Related paper on this patient: Koessler L, Louviot S, Dmochowski J, et al. Transcranial direct current stimulation reduces intracerebrally-recorded epileptic seizures and behavioral disturbances. Brain Stimulation 2023;16:667-669. https://doi.org/10.1016/j.brs.2023.03.040
 - Licence: CC BY 4.0, unchanged from the source record; see `LICENSE`.
