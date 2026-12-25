@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient",
-  "description": "This derivative BIDS-iEEG dataset contains five 60-second stereo-EEG segments from a single patient with refractory insulo-opercular epilepsy. Four segments were recorded outside transcranial direct current stimulation (tDCS) and one during concurrent tDCS. Recordings are exported in a bipolar montage (207 channels, 1024 Hz) as EDF files, and the headers are de-identified. The dataset is repackaged from the original Mendeley Data record.",
-  "methods_description": "Clinical SEEG was recorded with a 256-channel Micromed SD LTM 256 Headbox, with a white-matter contact as the recording reference. tDCS was delivered at +1 mA at the anode (T7) and -1 mA at the cathode (C6) for 20 minutes through two HD electrodes (Soterix Medical). The authors selected five 60-s segments containing epileptic discharges and exported them in a bipolar montage.",
+  "description": "A derivative BIDS-iEEG repackaging of five 60-second stereo-EEG segments from one patient with refractory insulo-opercular epilepsy. Four segments with epileptic discharges were recorded outside transcranial direct current stimulation (tDCS) and one during concurrent tDCS. Data are in a bipolar montage with 207 channels sampled at 1024 Hz, and the EDF headers are de-identified.",
+  "methods_description": "Stereo-EEG was recorded during clinical monitoring with a 256-channel Micromed SD LTM 256 Headbox, using an iEEG contact in the white matter as the reference. tDCS delivered +1 mA at the anode (T7) and -1 mA at the cathode (C6) for 20 minutes through two HD electrodes (Soterix Medical). The data authors selected the segments and exported them in a bipolar montage as EDF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -49,6 +49,11 @@
       "identifier": "https://nemar.org/dataset/nm000451",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.brs.2023.03.040",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -59,8 +64,12 @@
       "funder_name": "PhD grant, Conseil regional du Grand Est"
     },
     {
-      "funder_name": "Conseil regional du Grand Est",
+      "funder_name": "Conseil régional du Grand Est",
       "award_title": "PhD grant"
+    },
+    {
+      "funder_name": "City College of New York; Université de Lorraine",
+      "award_title": "DrEAM"
     }
   ],
   "resource_type_general": "Dataset",
@@ -79,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d1c791efde35a4075181e0e763f567de249ed901e430e11940fd926a0afc0a43"
+  "source_hash": "2f0f981bd31b59737012ddc83e6f9c1e5f3eac61fb714b9726fbb747b93fd972"
 }
