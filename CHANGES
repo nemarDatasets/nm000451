@@ -1,3 +1,6 @@
+1.0.13 2026-12-26
+	- Clarified in README that the upstream source does not list an approving ethics committee identifier.
+
 1.0.12	2026-12-26
   - Corrected the catalog keyword and clarified in the README, dataset description and recording sidecars that IED refers to ictal epileptic discharges in the Mendeley record. The bipolar montage describes the export.
 

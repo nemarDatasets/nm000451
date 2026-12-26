@@ -38,6 +38,8 @@ The [NeuralReport summary](derivatives/neuralreport/report.html) covers the conv
 
 ## Ethics
 
+The upstream source does not list an approving ethics committee identifier or protocol number.
+
 The Mendeley Data record and the related Brain Stimulation paper both state, “She gave informed consent to participate in this study (NCT03644732).”
 
 The identifier in the consent statement, NCT03644732, is the ClinicalTrials.gov registration of the study “Atlas of Human Cognition by SEEG” (University Hospital, Grenoble). It is a trial registration number, not an ethics committee reference. The Mendeley Data record lists “Ethics Approval” among the contributions of Sophie Colnat-Coulbois, Louise Tyvaert and Louis Maillard.
