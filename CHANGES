@@ -1,3 +1,7 @@
+1.0.11	2026-12-26
+  - Updated the conversion script to reproduce the fixed EDF dates and times, omit source copies and withhold acquisition timestamps from scans and conversion logs. The five EDFs and their relative timing are unchanged.
+  - Clarified digital zero and calibrated values in the README and channel descriptions. Regenerated NeuralReport.
+
 1.0.10	2026-12-26
   - channels.tsv: five channels that contain only zeros in all recordings are now marked bad, with the reason; the 11 repeated channels are described as copies.
   - electrodes.tsv: removed W_9, A_3 and A_9, which appear only in the labels of zero-filled channels and belong to no electrode listed in the source record.

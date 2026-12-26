@@ -49,7 +49,7 @@ T'_2 - T'_3	SEEG	µV	n/a	n/a	bipolar	T'	good	n/a
 T'_3 - T'_4	SEEG	µV	n/a	n/a	bipolar	T'	good	n/a
 T'_4 - T'_5	SEEG	µV	n/a	n/a	bipolar	T'	good	n/a
 T'_5 - T'_6	SEEG	µV	n/a	n/a	bipolar	T'	good	n/a
-T'_6 - T'_6	SEEG	µV	n/a	n/a	bipolar	T'	bad	flat in the source: every sample is 0 in all five recordings; label pairs a contact with itself
+T'_6 - T'_6	SEEG	µV	n/a	n/a	bipolar	T'	bad	flat in the source: every digital sample is 0 in all five recordings; label pairs a contact with itself
 T'_6 - T'_7	SEEG	µV	n/a	n/a	bipolar	T'	good	n/a
 T'_7 - T'_8	SEEG	µV	n/a	n/a	bipolar	T'	good	n/a
 H'_1 - H'_2	SEEG	µV	n/a	n/a	bipolar	H'	good	n/a
@@ -67,7 +67,7 @@ W'_3 - W'_4	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
 W'_4 - W'_5	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
 W'_5 - W'_6	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
 W'_6 - W'_7	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
-W_9 - W'_10	SEEG	µV	n/a	n/a	bipolar	n/a	bad	flat in the source: every sample is 0 in all five recordings; label mixes shaft names W and W'
+W_9 - W'_10	SEEG	µV	n/a	n/a	bipolar	n/a	bad	flat in the source: every digital sample is 0 in all five recordings; label mixes shaft names W and W'
 W'_10 - W'_11	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
 W'_11 - W'_12	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
 W'_12 - W'_13	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
@@ -78,13 +78,13 @@ W'_16 - W'_17	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
 W'_17 - W'_18	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
 A'_1 - A'_2	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
 A'_2 - A'_3	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
-A_3 - A'_4	SEEG	µV	n/a	n/a	bipolar	n/a	bad	flat in the source: every sample is 0 in all five recordings; label mixes shaft names A and A'
+A_3 - A'_4	SEEG	µV	n/a	n/a	bipolar	n/a	bad	flat in the source: every digital sample is 0 in all five recordings; label mixes shaft names A and A'
 A'_4 - A'_5	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
 A'_5 - A'_6	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
 A'_6 - A'_7	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
 A'_7 - A'_8	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
 A'_8 - A'_9	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
-A_9 - A'_10	SEEG	µV	n/a	n/a	bipolar	n/a	bad	flat in the source: every sample is 0 in all five recordings; label mixes shaft names A and A'
+A_9 - A'_10	SEEG	µV	n/a	n/a	bipolar	n/a	bad	flat in the source: every digital sample is 0 in all five recordings; label mixes shaft names A and A'
 A'_10 - A'_11	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
 A'_11 - A'_12	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
 A'_12 - A'_13	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
@@ -126,7 +126,7 @@ L'_5 - L'_6	SEEG	µV	n/a	n/a	bipolar	L'	good	n/a
 L'_6 - L'_7	SEEG	µV	n/a	n/a	bipolar	L'	good	n/a
 L'_7 - L'_8	SEEG	µV	n/a	n/a	bipolar	L'	good	n/a
 I'_1 - I'_2	SEEG	µV	n/a	n/a	bipolar	I'	good	n/a
-I'_2 - I'_2	SEEG	µV	n/a	n/a	bipolar	I'	bad	flat in the source: every sample is 0 in all five recordings; label pairs a contact with itself
+I'_2 - I'_2	SEEG	µV	n/a	n/a	bipolar	I'	bad	flat in the source: every digital sample is 0 in all five recordings; label pairs a contact with itself
 I'_3 - I'_4	SEEG	µV	n/a	n/a	bipolar	I'	good	n/a
 I'_4 - I'_5	SEEG	µV	n/a	n/a	bipolar	I'	good	n/a
 I'_5 - I'_6	SEEG	µV	n/a	n/a	bipolar	I'	good	n/a

@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-25T23:29:56+00:00",
+  "generated_at": "2026-12-26T12:48:24+00:00",
   "dataset_id": "nm000451",
   "dataset_title": "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient",
   "modality": "ieeg",
@@ -205,7 +205,7 @@
       "study": "NemarBidsIeeg",
       "task": "Other",
       "device": "iEEG",
-      "report": "nemarbidsieeg/nemarbidsieeg_light_20261225T232921Z_validation.html",
+      "report": "nemarbidsieeg/nemarbidsieeg_light_20261226T124811Z_validation.html",
       "snapshot_key": "nemarbidsieeg_light",
       "figures": {},
       "primary": null,
@@ -223,36 +223,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "53baeb10c26fe833",
+      "cache_root": "66f849146aac6990",
       "complete": true
     },
-    "generated_at": "2026-12-25T23:29:21+00:00",
-    "invocation_id": "121db87a2dc04c198b054b787af39960",
+    "generated_at": "2026-12-26T12:48:11+00:00",
+    "invocation_id": "41eb8b4afcb5445d82073afadedb2e80",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0002324432134628296,
-        "overview": 0.0007499903440475464,
-        "data_volume": 0.0019540637731552124,
-        "study_overview": 15.964391127228737,
-        "sensor3d": 0.00027751922607421875,
-        "events": 0.007157251238822937,
-        "evoked": 4.26173210144043e-06,
-        "decoding": 2.637505531311035e-06,
-        "drop_grid": 3.56137752532959e-06,
-        "encoding": 3.039836883544922e-06,
-        "connectivity": 2.8908252716064453e-06,
-        "config": 0.21194247901439667,
-        "runtime": 0.00017574429512023926
+        "verdict": 0.0005630850791931152,
+        "overview": 0.0013881176710128784,
+        "data_volume": 0.003748655319213867,
+        "study_overview": 0.7566938996315002,
+        "sensor3d": 0.00040456652641296387,
+        "events": 0.0185556560754776,
+        "evoked": 1.570582389831543e-05,
+        "decoding": 4.932284355163574e-06,
+        "drop_grid": 8.404254913330078e-06,
+        "encoding": 7.107853889465332e-06,
+        "connectivity": 7.987022399902344e-06,
+        "config": 0.018439143896102905,
+        "runtime": 0.0002626478672027588
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-25T23:29:21+00:00",
+      "recorded_at": "2026-12-26T12:48:11+00:00",
       "context": {
         "study": "NemarBidsIeeg",
         "task": null,
@@ -260,19 +260,19 @@
         "cluster": "auto",
         "analysis": "aca0b23ef8fc654f420a60fa776eef3d54909f73ee99af30ef9db40ca008236b"
       },
-      "total_s": 26.48688779771328,
-      "accounted_s": 16.928894251585007,
-      "overhead_s": 9.557993546128273,
+      "total_s": 1.4754445254802704,
+      "accounted_s": 1.0748618394136429,
+      "overhead_s": 0.4005826860666275,
       "phases": {
-        "events loading (Study.run)": 0.0747925341129303,
-        "events url map": 0.0049225687980651855,
-        "figures build": 0.001570001244544983,
-        "verdict": 0.0002088695764541626,
-        "report + figures": 16.847400277853012
+        "events loading (Study.run)": 0.16363917291164398,
+        "events url map": 0.021505624055862427,
+        "figures build": 0.007374778389930725,
+        "verdict": 0.0005713403224945068,
+        "report + figures": 0.8817709237337112
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidsieeg/nemarbidsieeg_light_20261225T232921Z_validation.single.html"
+    "single_file_report": "nemarbidsieeg/nemarbidsieeg_light_20261226T124811Z_validation.single.html"
   },
   "failures": []
 }
