@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient",
-  "description": "Five 60-second bipolar stereo-EEG segments from a single patient with refractory insulo-opercular epilepsy, containing ictal epileptic discharges. Four segments were recorded outside transcranial direct current stimulation (tDCS) and one during concurrent tDCS. This BIDS-iEEG derivative repackages the original Mendeley Data record with de-identified EDF headers and added sidecar files.",
-  "methods_description": "Recordings were acquired with a 256-channel Micromed SD LTM 256 Headbox, referenced to a white-matter iEEG contact, and exported by the authors in a bipolar montage at 1024 Hz. tDCS delivered +1 mA at the anode (T7) and -1 mA at the cathode (C6) for 20 minutes through two HD electrodes.",
+  "description": "A derivative BIDS-iEEG repackaging of five 60-second bipolar stereo-EEG segments from a single patient with refractory insulo-opercular epilepsy. The segments contain ictal epileptic discharges, four recorded outside transcranial direct current stimulation (tDCS) and one recorded during concurrent tDCS. Data are sampled at 1024 Hz across 207 bipolar channels and were de-identified at the EDF header level.",
+  "methods_description": "Clinical SEEG was recorded with a 256-channel Micromed SD LTM 256 Headbox, referenced to a white matter contact. tDCS was delivered for 20 minutes at +1 mA at the anode (T7) and -1 mA at the cathode (C6) through two HD electrodes (Soterix Medical). The authors selected 60-second segments and exported them in a bipolar montage as EDF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,10 +15,10 @@
   },
   "keywords": [
     {
-      "term": "stereo-EEG"
+      "term": "intracerebral EEG"
     },
     {
-      "term": "intracranial EEG"
+      "term": "stereo-EEG"
     },
     {
       "term": "Transcranial Direct Current Stimulation",
@@ -34,7 +34,7 @@
       "term": "epileptic discharges"
     },
     {
-      "term": "BIDS-iEEG"
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -88,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f18139726c984f589133be4856929acad89edf53375561853da6fcaa131633f8"
+  "source_hash": "7106b7e61564b134349632bb4b35487da1daac95a6a8a527c6531f3277424e51"
 }
