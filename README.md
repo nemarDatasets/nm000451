@@ -28,7 +28,7 @@ The EDFs contain no event annotations. The study reports that the fifth seizure 
 - In all five EDF files the patient field is `X X X X`, the recording field is `Startdate X X X X`, the start date is `01.01.85` and the start time is `00.00.00`. These are fixed placeholders, not acquisition dates. `acq_time` in `sub-01_scans.tsv` is `n/a`. Earlier revisions retained partial acquisition dates and times.
 - Signal samples and timing within each recording are unchanged: no filtering, resampling or re-referencing was applied here.
 - Eleven channel labels on electrode O' occur twice in the source files with identical traces. The second occurrence has the suffix ` #2`.
-- Not included: the original ZIP archive and the authors' electrode figure (MOS_CA_Figure2.jpg). There is no `sourcedata/` folder. The five EDFs in the archive are all represented here.
+- Not included: the original ZIP archive and the authors' electrode figure. There is no `sourcedata/` folder. The five EDFs in the archive are all represented here.
 
 ## Quality control
 
