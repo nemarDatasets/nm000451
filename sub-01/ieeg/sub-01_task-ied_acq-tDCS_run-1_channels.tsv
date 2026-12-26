@@ -49,7 +49,7 @@ T'_2 - T'_3	SEEG	µV	n/a	n/a	bipolar	T'	good	n/a
 T'_3 - T'_4	SEEG	µV	n/a	n/a	bipolar	T'	good	n/a
 T'_4 - T'_5	SEEG	µV	n/a	n/a	bipolar	T'	good	n/a
 T'_5 - T'_6	SEEG	µV	n/a	n/a	bipolar	T'	good	n/a
-T'_6 - T'_6	SEEG	µV	n/a	n/a	bipolar	T'	good	n/a
+T'_6 - T'_6	SEEG	µV	n/a	n/a	bipolar	T'	bad	flat in the source: every sample is 0 in all five recordings; label pairs a contact with itself
 T'_6 - T'_7	SEEG	µV	n/a	n/a	bipolar	T'	good	n/a
 T'_7 - T'_8	SEEG	µV	n/a	n/a	bipolar	T'	good	n/a
 H'_1 - H'_2	SEEG	µV	n/a	n/a	bipolar	H'	good	n/a
@@ -67,7 +67,7 @@ W'_3 - W'_4	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
 W'_4 - W'_5	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
 W'_5 - W'_6	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
 W'_6 - W'_7	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
-W_9 - W'_10	SEEG	µV	n/a	n/a	bipolar	W	good	n/a
+W_9 - W'_10	SEEG	µV	n/a	n/a	bipolar	n/a	bad	flat in the source: every sample is 0 in all five recordings; label mixes shaft names W and W'
 W'_10 - W'_11	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
 W'_11 - W'_12	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
 W'_12 - W'_13	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
@@ -78,13 +78,13 @@ W'_16 - W'_17	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
 W'_17 - W'_18	SEEG	µV	n/a	n/a	bipolar	W'	good	n/a
 A'_1 - A'_2	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
 A'_2 - A'_3	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
-A_3 - A'_4	SEEG	µV	n/a	n/a	bipolar	A	good	n/a
+A_3 - A'_4	SEEG	µV	n/a	n/a	bipolar	n/a	bad	flat in the source: every sample is 0 in all five recordings; label mixes shaft names A and A'
 A'_4 - A'_5	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
 A'_5 - A'_6	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
 A'_6 - A'_7	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
 A'_7 - A'_8	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
 A'_8 - A'_9	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
-A_9 - A'_10	SEEG	µV	n/a	n/a	bipolar	A	good	n/a
+A_9 - A'_10	SEEG	µV	n/a	n/a	bipolar	n/a	bad	flat in the source: every sample is 0 in all five recordings; label mixes shaft names A and A'
 A'_10 - A'_11	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
 A'_11 - A'_12	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
 A'_12 - A'_13	SEEG	µV	n/a	n/a	bipolar	A'	good	n/a
@@ -126,7 +126,7 @@ L'_5 - L'_6	SEEG	µV	n/a	n/a	bipolar	L'	good	n/a
 L'_6 - L'_7	SEEG	µV	n/a	n/a	bipolar	L'	good	n/a
 L'_7 - L'_8	SEEG	µV	n/a	n/a	bipolar	L'	good	n/a
 I'_1 - I'_2	SEEG	µV	n/a	n/a	bipolar	I'	good	n/a
-I'_2 - I'_2	SEEG	µV	n/a	n/a	bipolar	I'	good	n/a
+I'_2 - I'_2	SEEG	µV	n/a	n/a	bipolar	I'	bad	flat in the source: every sample is 0 in all five recordings; label pairs a contact with itself
 I'_3 - I'_4	SEEG	µV	n/a	n/a	bipolar	I'	good	n/a
 I'_4 - I'_5	SEEG	µV	n/a	n/a	bipolar	I'	good	n/a
 I'_5 - I'_6	SEEG	µV	n/a	n/a	bipolar	I'	good	n/a
@@ -146,17 +146,17 @@ R'_4 - R'_5	SEEG	µV	n/a	n/a	bipolar	R'	good	n/a
 R'_5 - R'_6	SEEG	µV	n/a	n/a	bipolar	R'	good	n/a
 R'_6 - R'_7	SEEG	µV	n/a	n/a	bipolar	R'	good	n/a
 R'_7 - R'_8	SEEG	µV	n/a	n/a	bipolar	R'	good	n/a
-O'_1 - O'_2 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	second channel with the label 'O'_1 - O'_2' in the source EDF; trace identical to the first one
-O'_2 - O'_3 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	second channel with the label 'O'_2 - O'_3' in the source EDF; trace identical to the first one
-O'_3 - O'_4 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	second channel with the label 'O'_3 - O'_4' in the source EDF; trace identical to the first one
-O'_4 - O'_5 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	second channel with the label 'O'_4 - O'_5' in the source EDF; trace identical to the first one
-O'_5 - O'_6 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	second channel with the label 'O'_5 - O'_6' in the source EDF; trace identical to the first one
-O'_6 - O'_7 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	second channel with the label 'O'_6 - O'_7' in the source EDF; trace identical to the first one
-O'_7 - O'_8 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	second channel with the label 'O'_7 - O'_8' in the source EDF; trace identical to the first one
-O'_8 - O'_9 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	second channel with the label 'O'_8 - O'_9' in the source EDF; trace identical to the first one
-O'_9 - O'_10 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	second channel with the label 'O'_9 - O'_10' in the source EDF; trace identical to the first one
-O'_10 - O'_11 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	second channel with the label 'O'_10 - O'_11' in the source EDF; trace identical to the first one
-O'_11 - O'_12 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	second channel with the label 'O'_11 - O'_12' in the source EDF; trace identical to the first one
+O'_1 - O'_2 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	samples identical to O'_1 - O'_2
+O'_2 - O'_3 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	samples identical to O'_2 - O'_3
+O'_3 - O'_4 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	samples identical to O'_3 - O'_4
+O'_4 - O'_5 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	samples identical to O'_4 - O'_5
+O'_5 - O'_6 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	samples identical to O'_5 - O'_6
+O'_6 - O'_7 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	samples identical to O'_6 - O'_7
+O'_7 - O'_8 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	samples identical to O'_7 - O'_8
+O'_8 - O'_9 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	samples identical to O'_8 - O'_9
+O'_9 - O'_10 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	samples identical to O'_9 - O'_10
+O'_10 - O'_11 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	samples identical to O'_10 - O'_11
+O'_11 - O'_12 #2	SEEG	µV	n/a	n/a	bipolar	O'	good	samples identical to O'_11 - O'_12
 X'_1 - X'_2	SEEG	µV	n/a	n/a	bipolar	X'	good	n/a
 X'_2 - X'_3	SEEG	µV	n/a	n/a	bipolar	X'	good	n/a
 X'_3 - X'_4	SEEG	µV	n/a	n/a	bipolar	X'	good	n/a

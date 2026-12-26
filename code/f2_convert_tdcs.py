@@ -145,7 +145,7 @@ wjson(f"{OUT}/participants.json", {"sex": {"Description": "record description ('
                                    "age": {"Description": "record description ('19 yo')", "Units": "year"},
                                    "diagnosis": {"Description": "record description"}})
 
-# sourcedata: authors' figure only, byte-identical, neutral name (original file name carries a name-derived token)
+# sourcedata: authors' figure only, byte-identical, neutral name
 os.makedirs(f"{OUT}/sourcedata", exist_ok=True)
 figs = glob.glob(os.path.join(W, "sourcedata_dl", "*.jpg")); assert len(figs) == 1
 FIGTOK = os.path.basename(figs[0]).split("_Figure")[0]
@@ -209,7 +209,7 @@ Funding (record): DrEAM (City College of New York, Universite de Lorraine); PhD 
 open(f"{OUT}/README", "w").write(README)
 open(f"{OUT}/CHANGES", "w").write("1.0.0 2026-10-01\n  - Derivative BIDS-iEEG repackaging (de-identified EDF headers) of Mendeley Data doi:10.17632/3krd4hrk86.1 for NEMAR.\n")
 
-# ---- scrub verification: tokens from the original patient field + figure name token, all files, names + bytes ----
+# ---- scrub verification: header and file name tokens, all files, names + bytes ----
 toks = sorted(t for t in TOKENS | {FIGTOK.lower()} if len(t) >= 3 and t not in ("x",))
 hits = []
 for dp, ds, fs in os.walk(OUT):

@@ -7,7 +7,7 @@
   "HardwareFilters": "n/a",
   "Manufacturer": "Micromed",
   "ManufacturersModelName": "SD LTM 256 Headbox (256-channel amplifier)",
-  "iEEGReference": "Bipolar derivations between adjacent contacts of the same electrode, as exported by the authors (e.g. \"S'_1 - S'_2\"). Recording reference (record description): an iEEG contact located in the white matter.",
+  "iEEGReference": "Bipolar derivations between adjacent contacts of the same electrode, as exported by the authors (e.g. \"S'_1 - S'_2\"). Five channels whose source labels do not form such a pair contain only zeros and are marked bad in channels.tsv. Recording reference (record description): an iEEG contact located in the white matter.",
   "SEEGChannelCount": 207,
   "ECOGChannelCount": 0,
   "EEGChannelCount": 0,

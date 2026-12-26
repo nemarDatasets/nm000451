@@ -6,6 +6,8 @@ This is a **derivative** BIDS-iEEG dataset. It repackages five 60-second stereo-
 
 - 1 participant (`sub-01`: female, 19 years, refractory insulo-opercular epilepsy) and 5 EDF recordings, 300 s in total.
 - 207 bipolar SEEG channels per recording, sampled at 1024 Hz, in µV.
+- Five of the 207 channels contain only zeros in every recording, as in the source files: `T'_6 - T'_6`, `I'_2 - I'_2`, `W_9 - W'_10`, `A_3 - A'_4` and `A_9 - A'_10`. They are marked `bad` in `channels.tsv`; exclude them from analysis. Their labels repeat a contact or mix shaft names. The source record lists 17 electrodes, all with primed names, so `electrodes.tsv` has no entry for `W_9`, `A_3` or `A_9`.
+- Eleven further channels are copies (see the ` #2` suffix below), which leaves 191 distinct non-zero channels.
 - Task label `ied`: segments containing ictal epileptic discharges, taken from clinical SEEG monitoring. The label describes the discharges in the selected segments.
 
 | Recording (`sub-01/ieeg/`) | File in the source record | Condition |
@@ -37,6 +39,8 @@ The [NeuralReport summary](derivatives/neuralreport/report.html) covers the conv
 ## Ethics
 
 The Mendeley Data record and the related Brain Stimulation paper both state, “She gave informed consent to participate in this study (NCT03644732).”
+
+NCT03644732 is the ClinicalTrials.gov registration of the study “Atlas of Human Cognition by SEEG” (University Hospital, Grenoble). It is a trial registration number, not an ethics committee reference. The Mendeley Data record lists “Ethics Approval” among the contributions of Sophie Colnat-Coulbois, Louise Tyvaert and Louis Maillard.
 
 ## Source
 

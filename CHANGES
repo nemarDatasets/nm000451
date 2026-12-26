@@ -1,3 +1,10 @@
+1.0.10	2026-12-26
+  - channels.tsv: five channels that contain only zeros in all recordings are now marked bad, with the reason; the 11 repeated channels are described as copies.
+  - electrodes.tsv: removed W_9, A_3 and A_9, which appear only in the labels of zero-filled channels and belong to no electrode listed in the source record.
+  - ieeg.json: iEEGReference mentions the five zero-filled channels.
+  - code: shortened two comments in the historical converter.
+  - README: described these channels, and explained the trial registration number and the ethics contributions credited in the source record. No signal changes.
+
 1.0.9	2026-12-26
   - README: the omitted electrode figure is now described without its source filename.
 
