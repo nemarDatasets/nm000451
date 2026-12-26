@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient",
-  "description": "A derivative BIDS-iEEG dataset containing five 60-second bipolar stereo-EEG segments from one patient with refractory insulo-opercular epilepsy. Four segments contain epileptic discharges outside transcranial direct current stimulation (tDCS), and one was recorded during concurrent tDCS. The recordings were selected and exported by the original authors and repackaged with de-identified EDF headers and BIDS sidecars.",
-  "methods_description": "Recordings were acquired with a 256-channel Micromed SD LTM 256 Headbox at 1024 Hz in a bipolar montage, using a white-matter iEEG contact as the recording reference. tDCS was delivered at +1 mA at the anode (T7) and -1 mA at the cathode (C6) for 20 minutes through two HD electrodes (Soterix Medical).",
+  "description": "A derivative BIDS-iEEG dataset containing five 60-second bipolar stereo-EEG segments from one patient with refractory insulo-opercular epilepsy. Four segments contain ictal epileptic discharges outside transcranial direct current stimulation (tDCS), and one was recorded during concurrent tDCS. The recordings were selected and exported by the original authors and repackaged with de-identified EDF headers and BIDS sidecars.",
+  "methods_description": "Recordings were acquired with a 256-channel Micromed SD LTM 256 Headbox at 1024 Hz using a white-matter iEEG contact as the recording reference. The authors exported the five selected segments in a bipolar montage. tDCS was delivered at +1 mA at the anode (T7) and -1 mA at the cathode (C6) for 20 minutes through two HD electrodes (Soterix Medical).",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -29,7 +29,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "interictal epileptic discharges"
+      "term": "ictal epileptic discharges"
     },
     {
       "term": "Transcranial Direct Current Stimulation",

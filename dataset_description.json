@@ -31,7 +31,7 @@
   "GeneratedBy": [
     {
       "Name": "Authors' segment selection and bipolar export (data authors)",
-      "Description": "Per the record: five 60-s segments with epileptic discharges, outside (IED1-4) and during tDCS (IED*), selected and exported in a bipolar montage as EDF (1024 Hz). Raw referential recordings not released."
+      "Description": "Per the record: five 60-s segments with ictal epileptic discharges, outside (IED1-4) and during tDCS (IED*), selected and exported in a bipolar montage as EDF (1024 Hz). Raw referential recordings not released."
     },
     {
       "Name": "NEMAR iEEG repackaging (f2_convert_tdcs.py)",
@@ -39,6 +39,6 @@
       "Description": "EDF header de-identification only: patient and recording fields masked, header start date and clock time replaced by the fixed values 01.01.85 and 00.00.00, 11 repeated channel labels suffixed ' #2'. Signal samples unchanged. Sidecars added."
     }
   ],
-  "Version": "1.0.11",
-  "Description": "Five 60-second bipolar stereo-EEG segments selected by the authors from one clinical recording series, four outside tDCS and one during stimulation. The source and this derivative use 1024 Hz sampling."
+  "Version": "1.0.12",
+  "Description": "Five 60-second bipolar stereo-EEG segments containing ictal epileptic discharges selected by the authors from one clinical recording series, four outside tDCS and one during stimulation. The source and this derivative use 1024 Hz sampling."
 }

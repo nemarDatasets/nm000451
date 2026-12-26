@@ -1,6 +1,6 @@
 # Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient
 
-This is a **derivative** BIDS-iEEG dataset. It repackages five 60-second stereo-EEG (SEEG) segments from one patient, published by Koessler, Louviot, Colnat-Coulbois, Tyvaert and Maillard on Mendeley Data (version 1, https://doi.org/10.17632/3krd4hrk86.1). The authors selected the segments and exported them in a bipolar montage. The continuous recording with its original reference was not released.
+This is a **derivative** BIDS-iEEG dataset. It repackages five 60-second stereo-EEG (SEEG) segments containing ictal epileptic discharges from one patient, published by Koessler, Louviot, Colnat-Coulbois, Tyvaert and Maillard on Mendeley Data (version 1, https://doi.org/10.17632/3krd4hrk86.1). The authors selected the segments and exported them in a bipolar montage. The continuous recording with its original reference was not released.
 
 ## Contents
 
@@ -8,7 +8,7 @@ This is a **derivative** BIDS-iEEG dataset. It repackages five 60-second stereo-
 - 207 bipolar SEEG channels per recording, sampled at 1024 Hz, in µV.
 - Five of the 207 channels contain only digital zeros in every recording, as in the source files: `T'_6 - T'_6`, `I'_2 - I'_2`, `W_9 - W'_10`, `A_3 - A'_4` and `A_9 - A'_10`. EDF calibration maps digital zero to about 0.0763 µV, so these traces appear flat at a small offset in readers such as MNE. They are marked `bad` in `channels.tsv`; exclude them from analysis. Their labels repeat a contact or mix shaft names. The source record lists 17 electrodes, all with primed names, so `electrodes.tsv` has no entry for `W_9`, `A_3` or `A_9`.
 - Eleven further channels are copies (see the ` #2` suffix below), which leaves 191 distinct channels with nonzero digital samples.
-- Task label `ied`: segments containing ictal epileptic discharges, taken from clinical SEEG monitoring. The label describes the discharges in the selected segments.
+- Task label `ied`: segments containing ictal epileptic discharges, taken from clinical SEEG monitoring. The source uses IED for ictal epileptic discharges recorded during seizures.
 
 | Recording (`sub-01/ieeg/`) | File in the source record | Condition |
 |---|---|---|

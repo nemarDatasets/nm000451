@@ -1,3 +1,6 @@
+1.0.12	2026-12-26
+  - Corrected the catalog keyword and clarified in the README, dataset description and recording sidecars that IED refers to ictal epileptic discharges in the Mendeley record. The bipolar montage describes the export.
+
 1.0.11	2026-12-26
   - Updated the conversion script to reproduce the fixed EDF dates and times, omit source copies and withhold acquisition timestamps from scans and conversion logs. The five EDFs and their relative timing are unchanged.
   - Clarified digital zero and calibrated values in the README and channel descriptions. Regenerated NeuralReport.
