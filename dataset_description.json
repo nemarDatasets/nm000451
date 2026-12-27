@@ -19,7 +19,9 @@
     "https://doi.org/10.17632/3krd4hrk86.1",
     "https://data.mendeley.com/datasets/3krd4hrk86/1",
     "https://doi.org/10.1016/j.brs.2023.03.040",
-    "https://clinicaltrials.gov/study/NCT03644732"
+    "https://clinicaltrials.gov/study/NCT03644732",
+    "https://doi.org/10.7554/elife.76544",
+    "https://doi.org/10.1016/j.isci.2025.113874"
   ],
   "SourceDatasets": [
     {
@@ -39,6 +41,10 @@
       "Description": "EDF header de-identification only: patient and recording fields masked, header start date and clock time replaced by the fixed values 01.01.85 and 00.00.00, 11 repeated channel labels suffixed ' #2'. Signal samples unchanged. Sidecars added."
     }
   ],
-  "Version": "1.0.13",
-  "Description": "Five 60-second bipolar stereo-EEG segments containing ictal epileptic discharges selected by the authors from one clinical recording series, four outside tDCS and one during stimulation. The source and this derivative use 1024 Hz sampling."
+  "Version": "1.0.14",
+  "Description": "Five 60-second bipolar stereo-EEG segments containing ictal epileptic discharges selected by the authors from one clinical recording series, four outside tDCS and one during stimulation. The source and this derivative use 1024 Hz sampling.",
+  "EthicsApprovals": [
+    "She gave informed consent to participate in this study (NCT03644732). (Source: https://doi.org/10.1016/j.brs.2023.03.040)",
+    "ClinicalTrials.gov NCT03644732 (MAPCOG-SEEG, IdRCB: 2017-A03248-45) was approved by the human investigation committee (CHRU Nancy reference center) / National French Science Ethical Committee with written informed consent (see PMC9457683, https://doi.org/10.7554/elife.76544; PMC12648984, https://doi.org/10.1016/j.isci.2025.113874)."
+  ]
 }
