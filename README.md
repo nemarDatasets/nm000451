@@ -38,22 +38,15 @@ The [NeuralReport summary](derivatives/neuralreport/report.html) covers the conv
 
 ## Ethics
 
-The upstream source does not list an approving ethics committee identifier or protocol number.
+Consent: the Mendeley Data record and the related Brain Stimulation paper (https://doi.org/10.1016/j.brs.2023.03.040) both state, “She gave informed consent to participate in this study (NCT03644732).”
 
-The Mendeley Data record and the related Brain Stimulation paper both state, “She gave informed consent to participate in this study (NCT03644732).”
+Approval: neither of these two sources names an ethics committee. The approval of the study is documented elsewhere:
 
-The identifier in the consent statement, NCT03644732, is the ClinicalTrials.gov registration of the study “Atlas of Human Cognition by SEEG” (University Hospital, Grenoble). It is a trial registration number, not an ethics committee reference. The Mendeley Data record lists “Ethics Approval” among the contributions of Sophie Colnat-Coulbois, Louise Tyvaert and Louis Maillard.
+- The ClinicalTrials.gov record [NCT03644732](https://clinicaltrials.gov/study/NCT03644732), “Atlas of Human Cognition by SEEG (MAPCOG-SEEG)”, gives the study number 2017-A03248-45 (ID RCB). The sponsor is the University Hospital, Grenoble, and CHRU Nancy is one of the sites.
+- Two other papers with data from this study state its approval under the same number: https://doi.org/10.7554/elife.76544 (PMC9457683), “approved by the human investigation committee (CHRU Nancy, reference center; MAPCOG-SEEG 2017-A03248-45)”, and https://doi.org/10.1016/j.isci.2025.113874 (PMC12648984), “approved by the National French Science Ethical Committee”.
 
 ## Source
 
 - Koessler L, Louviot S, Colnat-Coulbois S, Tyvaert L, Maillard L. Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient. Mendeley Data, V1. https://doi.org/10.17632/3krd4hrk86.1 (record page: https://data.mendeley.com/datasets/3krd4hrk86/1). Please cite this record when using the data.
 - Related paper on this patient: Koessler L, Louviot S, Dmochowski J, et al. Transcranial direct current stimulation reduces intracerebrally-recorded epileptic seizures and behavioral disturbances. Brain Stimulation 2023;16:667-669. https://doi.org/10.1016/j.brs.2023.03.040
 - Licence: CC BY 4.0, unchanged from the source record; see `LICENSE`.
-
-## Ethics
-
-From the accompanying Brain Stimulation paper (`https://doi.org/10.1016/j.brs.2023.03.040`):
-
-> "She gave informed consent to participate in this study (NCT03644732)."
-
-Official trial registration **ClinicalTrials.gov `NCT03644732`** (`MAPCOG-SEEG`, `IdRCB: 2017-A03248-45`) and CHRU Nancy reference-center publications (`https://doi.org/10.7554/elife.76544`, `PMC9457683`; `https://doi.org/10.1016/j.isci.2025.113874`, `PMC12648984`) document approval by the human investigation committee (CHRU Nancy reference center) / National French Science Ethical Committee with written informed consent.
