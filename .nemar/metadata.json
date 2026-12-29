@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient",
-  "description": "A derivative BIDS-iEEG repackaging of five 60-second bipolar stereo-EEG segments from one patient with refractory insulo-opercular epilepsy. The segments contain ictal epileptic discharges, four recorded outside transcranial direct current stimulation (tDCS) and one recorded during concurrent tDCS. The data were recorded at 1024 Hz across 207 bipolar channels during clinical SEEG monitoring. EDF headers were de-identified for this release.",
-  "methods_description": "Stereo-EEG was recorded with a 256-channel Micromed SD LTM 256 Headbox, using an iEEG contact in the white matter as reference. tDCS was delivered at +1 mA at the anode (T7) and -1 mA at the cathode (C6) for 20 minutes through two HD electrodes (Soterix Medical). The authors selected five 60-s segments and exported them in a bipolar montage as EDF at 1024 Hz.",
+  "description": "Five 60-second bipolar stereo-EEG segments from a single patient with refractory insulo-opercular epilepsy, containing ictal epileptic discharges. Four segments were recorded outside transcranial direct current stimulation (tDCS) and one during concurrent tDCS. This BIDS-iEEG derivative repackages the authors' Mendeley Data release, with 207 bipolar channels sampled at 1024 Hz and de-identified EDF headers.",
+  "methods_description": "Stereo-EEG was recorded with a 256-channel Micromed SD LTM 256 Headbox, referenced to a white-matter contact. tDCS delivered +1 mA at the anode (T7) and -1 mA at the cathode (C6) for 20 minutes through two HD electrodes. The authors selected 60-s segments and exported them in a bipolar montage as EDF at 1024 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,10 +15,10 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "stereo-EEG"
     },
     {
-      "term": "stereo-EEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "Transcranial Direct Current Stimulation",
@@ -34,9 +34,7 @@
       "term": "epileptic discharges"
     },
     {
-      "term": "Seizures",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -89,7 +87,7 @@
     "ieeg"
   ],
   "sizes": [
-    "365 MB (17 files)"
+    "122 MB (7 files)"
   ],
   "formats": [
     ".edf",
@@ -100,5 +98,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6899ddfc416d60e46ef90114ee389986d24d310b3833351f2ac49013b3aaa2c2"
+  "source_hash": "2d6d38edf6437fa0445d23da87897c09a20020b73aa81f752b3672355a8ffc3f"
 }
