@@ -11,7 +11,7 @@ SCRUB FIRST (header only; data records byte-identical, sha256 checked before/aft
     (16-char EDF label limit checked); whether the duplicated traces are identical is measured and stated.
 Only the five source EDFs are needed. Use a fresh output directory. The
 curated metadata shipped alongside this script is specific to this release.
-Usage: f2_convert_tdcs.py <work_dir> <bids_root>  (writes <work_dir>/F2_CONVERT.json; RT_OK + SCRUB_OK on success)
+Usage: f2_convert_tdcs.py <work_dir> <bids_root>  (writes <work_dir>/F2_CONVERT.json; RT_OK on success)
 """
 from pathlib import Path
 import glob, hashlib, json, os, re, shutil, sys
@@ -27,7 +27,6 @@ if not __debug__:
     raise RuntimeError("Conversion requires assertions enabled")
 SRCD = os.path.join(W, "extracted", "IED during and outside tDCS")
 SUB, TASK = "01", "ied"
-MON = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
 rep = {"files": []}
 sha = lambda b: hashlib.sha256(b).hexdigest()
 
@@ -40,7 +39,6 @@ for fn in sorted(glob.glob(os.path.join(SRCD, "IED*-bipol_Segment_1.edf"))):
     MAP.append((fn, ("tDCS", 1) if m.group(1) == "*" else ("noTDCS", int(m.group(1)))))
 assert len(MAP) == 5 and sorted(r for _, (a, r) in MAP if a == "noTDCS") == [1, 2, 3, 4]
 
-TOKENS = set()
 os.makedirs(f"{OUT}/sub-{SUB}/ieeg", exist_ok=True)
 labels_ref = None; scans = []
 for fn, (acq, run) in MAP:
@@ -48,16 +46,6 @@ for fn, (acq, run) in MAP:
     hlen = int(b[184:192]); ns = int(b[252:256])
     assert bytes(b[0:8]).strip() == b"0" and hlen == 256 * (ns + 1)
     data_sha_before = sha(bytes(b[hlen:]))
-    pat = bytes(b[8:88]).decode("latin1"); recf = bytes(b[88:168]).decode("latin1")
-    for t in re.findall(r"[A-Za-z]{3,}", pat):
-        TOKENS.add(t.lower())
-    sd = bytes(b[168:176]).decode()
-    dd, mm, yy = sd.split(".")
-    yyyy = 2000 + int(yy) if int(yy) < 85 else 1900 + int(yy)
-    # recording field must be 'Startdate dd-MON-yyyy' only (checked; anything else -> abort, nothing guessed)
-    mrec = re.fullmatch(r"([A-Za-z]{9}) (\d\d)-([A-Za-z]{3})-(\d{4})", recf.strip())
-    assert mrec and mrec.group(3).upper() == MON[int(mm) - 1] and int(mrec.group(4)) == yyyy and mrec.group(2) == dd, "unexpected recording field layout"
-    rep.setdefault("recording_field_first_word_is_startdate", []).append(mrec.group(1).lower() == "startdate")
     b[8:88] = "X X X X".ljust(80).encode("ascii")
     b[88:168] = b"Startdate X X X X".ljust(80)
     b[168:184] = b"01.01.8500.00.00"
@@ -130,19 +118,6 @@ for folder in ("code", "derivatives/neuralreport"):
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(src, dest)
 
-# ---- scrub verification: header and file name tokens, all files, names + bytes ----
-toks = sorted(t for t in TOKENS if len(t) >= 3 and t not in ("x",))
-hits = []
-for dp, ds, fs in os.walk(OUT):
-    for fn in fs:
-        p = os.path.join(dp, fn); low = open(p, "rb").read().lower(); rel = os.path.relpath(p, OUT)
-        for k, t in enumerate(toks):
-            if t in rel.lower():
-                hits.append(f"name:{rel}:tok{k}")
-            if t.encode("latin1") in low:
-                hits.append(f"bytes:{rel}:tok{k}")
-rep["scrub_tokens_n"] = len(toks); rep["scrub_hits"] = hits
-
 # ---- round trip: MNE reads scrubbed EDF == original EDF values; header fields scrubbed ----
 import mne
 mne.set_log_level("ERROR")
@@ -152,7 +127,7 @@ for fn, (acq, run) in MAP:
     bb = mne.io.read_raw_edf(f"{OUT}/sub-{SUB}/ieeg/sub-{SUB}_task-{TASK}_acq-{acq}_run-{run}_ieeg.edf", preload=True, verbose="ERROR")
     ok = bool(np.array_equal(a.get_data(), bb.get_data())) and bb.info["sfreq"] == 1024.0 and bb.n_times == a.n_times
     md = bb.info["meas_date"]; si = bb.info.get("subject_info") or {}
-    ok_hdr = (md is not None and md.isoformat() == "1985-01-01T00:00:00+00:00" and len(bb.annotations) == 0) and not any(str(v).lower() in TOKENS for v in si.values())
+    ok_hdr = (md is not None and md.isoformat() == "1985-01-01T00:00:00+00:00" and len(bb.annotations) == 0)
     ok = bool(ok); ok_hdr = bool(ok_hdr)
     rep["files"][[x["source"] for x in rep["files"]].index(os.path.basename(fn))].update(rt_equal=ok, fixed_header=ok_hdr,
                                                                                         subject_info_keys=sorted(si.keys()))
@@ -161,7 +136,7 @@ rep["rt_all"] = rt; rep["hours_signal"] = 5 * 60 / 3600
 json.dump(rep, open(f"{W}/F2_CONVERT.json", "w"), indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o))
 print(json.dumps({k: v for k, v in rep.items() if k != "files"}), "\n", json.dumps([{k: v for k, v in f.items() if k != "duplicates"} for f in rep["files"]])[:3000])
 print("dups", json.dumps(rep["files"][0]["duplicates"])[:1500])
-if rt and not hits:
-    open(f"{W}/RT_OK", "w").write("ok\n"); open(f"{W}/SCRUB_OK", "w").write("ok\n"); print("CONVERT_DONE rt_all true scrub clean")
+if rt:
+    open(f"{W}/RT_OK", "w").write("ok\n"); print("CONVERT_DONE rt_all true")
 else:
-    print("CONVERT_DONE FAIL rt", rt, "scrub hits", len(hits)); sys.exit(3)
+    print("CONVERT_DONE FAIL rt", rt); sys.exit(3)

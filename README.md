@@ -27,7 +27,7 @@ Each file is a continuous 60-second segment. The EDFs contain no event annotatio
 
 ## De-identification and changes from the source
 
-- In all five EDF files the patient field is `X X X X`, the recording field is `Startdate X X X X`, the start date is `01.01.85` and the start time is `00.00.00`. These are fixed placeholders, not acquisition dates. `acq_time` in `sub-01_scans.tsv` is `n/a`. Earlier revisions retained partial acquisition dates and times. The [conversion script](code/f2_convert_tdcs.py) now applies the same fixed values before writing each EDF. It omits acquisition timestamps from its conversion report and writes no duplicate recordings or electrode figure.
+- In all five EDF files the patient field is `X X X X`, the recording field is `Startdate X X X X`, the start date is `01.01.85` and the start time is `00.00.00`. These are fixed placeholders, not acquisition dates. `acq_time` in `sub-01_scans.tsv` is `n/a`. The [conversion script](code/f2_convert_tdcs.py) now applies the same fixed values before writing each EDF. It omits acquisition timestamps from its conversion report and writes no duplicate recordings or electrode figure.
 - Signal samples and timing within each recording are unchanged: no filtering, resampling or re-referencing was applied here.
 - Eleven channel labels on electrode O' occur twice in the source files with identical traces. The second occurrence has the suffix ` #2`.
 - Not included: the original ZIP archive and the authors' electrode figure. There is no `sourcedata/` folder. The five EDFs in the archive are all represented here.
