@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000451-blue)](https://doi.org/10.82901/nemar.nm000451)
+
 # Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient
 
 This is a **derivative** BIDS-iEEG dataset. It repackages five 60-second stereo-EEG (SEEG) segments containing ictal epileptic discharges from one patient, published by Koessler, Louviot, Colnat-Coulbois, Tyvaert and Maillard on Mendeley Data (version 1, https://doi.org/10.17632/3krd4hrk86.1). The authors selected the segments and exported them in a bipolar montage. The continuous recording with its original reference was not released.
